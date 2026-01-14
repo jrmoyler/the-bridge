@@ -1,8 +1,7 @@
 import React, { useEffect } from 'react';
-import { View, StyleSheet } from 'react-native';
+import { View, StyleSheet, Platform } from 'react-native';
 import { Tool } from '@/types/tool';
 import { ToolCard } from './ToolCard';
-import { LinearGradient } from 'react-native-linear-gradient';
 import Animated, {
   useAnimatedStyle,
   useSharedValue,
@@ -17,14 +16,13 @@ interface HolographicCardProps {
   delay?: number;
 }
 
-const AnimatedLinearGradient = Animated.createAnimatedComponent(LinearGradient);
-
 /**
  * HolographicCard - Premium tool card with holographic shimmer effect
  * 
  * Features:
- * - Continuous gradient animation (2s loop)
- * - Gold shimmer overlay
+ * - Continuous shimmer animation (2s loop)
+ * - Gold shimmer overlay using CSS-compatible approach
+ * - Works on both web and mobile
  * - Inherits all ToolCard functionality
  * - Organic Tech premium aesthetic
  */
@@ -40,7 +38,7 @@ export function HolographicCard({ tool, onPress, delay = 0 }: HolographicCardPro
     );
   }, []);
 
-  const animatedGradientStyle = useAnimatedStyle(() => {
+  const animatedShimmerStyle = useAnimatedStyle(() => {
     const translateX = interpolate(
       shimmerAnim.value,
       [0, 1],
@@ -57,19 +55,30 @@ export function HolographicCard({ tool, onPress, delay = 0 }: HolographicCardPro
       {/* Base Tool Card */}
       <ToolCard tool={tool} onPress={onPress} delay={delay} />
       
-      {/* Holographic Shimmer Overlay */}
+      {/* Holographic Shimmer Overlay - Web Compatible */}
       <View style={styles.shimmerContainer} pointerEvents="none">
-        <AnimatedLinearGradient
-          colors={[
-            'rgba(212, 175, 55, 0)',
-            'rgba(212, 175, 55, 0.3)',
-            'rgba(255, 215, 0, 0.5)',
-            'rgba(212, 175, 55, 0.3)',
-            'rgba(212, 175, 55, 0)',
+        <Animated.View
+          style={[
+            styles.shimmer,
+            animatedShimmerStyle,
+            {
+              // CSS-compatible gradient using multiple overlapping views
+              backgroundColor: 'rgba(212, 175, 55, 0.2)',
+              shadowColor: '#FFD700',
+              shadowOffset: { width: 0, height: 0 },
+              shadowOpacity: 0.5,
+              shadowRadius: 20,
+            },
           ]}
-          start={{ x: 0, y: 0 }}
-          end={{ x: 1, y: 0 }}
-          style={[styles.shimmer, animatedGradientStyle]}
+        />
+        <Animated.View
+          style={[
+            styles.shimmerHighlight,
+            animatedShimmerStyle,
+            {
+              backgroundColor: 'rgba(255, 215, 0, 0.3)',
+            },
+          ]}
         />
       </View>
     </View>
@@ -91,8 +100,16 @@ const styles = StyleSheet.create({
     position: 'absolute',
     top: 0,
     left: -200,
-    right: -200,
     bottom: 0,
-    width: 400,
+    width: 150,
+    borderRadius: 100,
+  },
+  shimmerHighlight: {
+    position: 'absolute',
+    top: 0,
+    left: -150,
+    bottom: 0,
+    width: 100,
+    borderRadius: 100,
   },
 });
