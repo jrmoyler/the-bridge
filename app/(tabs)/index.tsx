@@ -1,14 +1,15 @@
 import React, { useState, useMemo, useCallback } from 'react';
-import { View, FlatList, RefreshControl, StyleSheet } from 'react-native';
+import { View, FlatList, RefreshControl, StyleSheet, Text } from 'react-native';
 import { ScreenContainer } from '@/components/screen-container';
 import { SearchBar } from '@/components/SearchBar';
 import { FilterTabs } from '@/components/FilterTabs';
+import { CategoryFilter } from '@/components/CategoryFilter';
 import { ToolCard } from '@/components/ToolCard';
 import { HolographicCard } from '@/components/HolographicCard';
 import { ToolDetailModal } from '@/components/ToolDetailModal';
 import { OnboardingTour } from '@/components/OnboardingTour';
-import { tools } from '@/data/tools';
-import { Tool, FilterType } from '@/types/tool';
+import { tools, getToolCountByCategory } from '@/data/tools';
+import { Tool, FilterType, ToolCategory } from '@/types/tool';
 import { useColors } from '@/hooks/use-colors';
 import Fuse from 'fuse.js';
 
@@ -17,7 +18,8 @@ import Fuse from 'fuse.js';
  * 
  * A high-end discovery app for AI-literacy featuring:
  * - The Concierge (fuzzy search bar)
- * - The Library (950+ AI tools)
+ * - The Library (1050+ AI tools)
+ * - Category filtering (12 categories)
  * - Premium Vault (holographic shimmer cards)
  * - Onboarding Tour (first-time users)
  */
@@ -25,8 +27,12 @@ export default function HomeScreen() {
   const colors = useColors();
   const [searchQuery, setSearchQuery] = useState('');
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
+  const [activeCategory, setActiveCategory] = useState<ToolCategory | 'all'>('all');
   const [selectedTool, setSelectedTool] = useState<Tool | null>(null);
   const [refreshing, setRefreshing] = useState(false);
+
+  // Get tool counts by category
+  const toolCounts = useMemo(() => getToolCountByCategory(), []);
 
   // Configure Fuse.js for fuzzy search
   const fuse = useMemo(
@@ -43,11 +49,16 @@ export default function HomeScreen() {
   const filteredTools = useMemo(() => {
     let result = tools;
 
-    // Apply filter
+    // Apply premium/core filter
     if (activeFilter === 'core') {
-      result = tools.filter((t) => !t.isPremium);
+      result = result.filter((t) => !t.isPremium);
     } else if (activeFilter === 'premium') {
-      result = tools.filter((t) => t.isPremium);
+      result = result.filter((t) => t.isPremium);
+    }
+
+    // Apply category filter
+    if (activeCategory !== 'all') {
+      result = result.filter((t) => t.category === activeCategory);
     }
 
     // Apply search
@@ -58,7 +69,7 @@ export default function HomeScreen() {
     }
 
     return result;
-  }, [searchQuery, activeFilter, fuse]);
+  }, [searchQuery, activeFilter, activeCategory, fuse]);
 
   const handleRefresh = useCallback(() => {
     setRefreshing(true);
@@ -100,6 +111,46 @@ export default function HomeScreen() {
 
   const keyExtractor = useCallback((item: Tool) => item.id, []);
 
+  const renderListHeader = useCallback(() => (
+    <View>
+      {/* Search Bar */}
+      <View style={styles.searchContainer}>
+        <SearchBar onSearch={setSearchQuery} />
+      </View>
+
+      {/* Filter Tabs */}
+      <View style={styles.filterContainer}>
+        <FilterTabs
+          activeFilter={activeFilter}
+          onFilterChange={setActiveFilter}
+        />
+      </View>
+
+      {/* Category Filter */}
+      <View style={styles.categoryContainer}>
+        <CategoryFilter
+          activeCategory={activeCategory}
+          onCategoryChange={setActiveCategory}
+          toolCounts={toolCounts}
+        />
+      </View>
+
+      {/* Results Count */}
+      <View style={styles.resultsContainer}>
+        <Text
+          style={[
+            styles.resultsText,
+            {
+              color: colors.muted,
+            },
+          ]}
+        >
+          {filteredTools.length} {filteredTools.length === 1 ? 'tool' : 'tools'} found
+        </Text>
+      </View>
+    </View>
+  ), [activeFilter, activeCategory, toolCounts, filteredTools.length, colors.muted]);
+
   return (
     <ScreenContainer className="bg-background">
       {/* Onboarding Tour */}
@@ -107,19 +158,6 @@ export default function HomeScreen() {
 
       {/* Main Content */}
       <View style={styles.container}>
-        {/* Search Bar */}
-        <View style={styles.searchContainer}>
-          <SearchBar onSearch={setSearchQuery} />
-        </View>
-
-        {/* Filter Tabs */}
-        <View style={styles.filterContainer}>
-          <FilterTabs
-            activeFilter={activeFilter}
-            onFilterChange={setActiveFilter}
-          />
-        </View>
-
         {/* Tool Grid */}
         <FlatList
           data={filteredTools}
@@ -129,6 +167,7 @@ export default function HomeScreen() {
           columnWrapperStyle={styles.row}
           contentContainerStyle={styles.listContent}
           showsVerticalScrollIndicator={false}
+          ListHeaderComponent={renderListHeader}
           refreshControl={
             <RefreshControl
               refreshing={refreshing}
@@ -159,7 +198,19 @@ const styles = StyleSheet.create({
     paddingBottom: 16,
   },
   filterContainer: {
-    paddingBottom: 16,
+    paddingBottom: 12,
+  },
+  categoryContainer: {
+    paddingBottom: 12,
+  },
+  resultsContainer: {
+    paddingBottom: 12,
+    paddingHorizontal: 4,
+  },
+  resultsText: {
+    fontSize: 13,
+    fontWeight: '500',
+    letterSpacing: 0.2,
   },
   listContent: {
     paddingBottom: 24,
