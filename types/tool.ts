@@ -28,4 +28,4 @@ export type ToolCategory =
 
 export type ToolType = 'core' | 'google' | 'gpt' | 'claude';
 
-export type FilterType = 'all' | 'core' | 'premium';
+export type FilterType = 'all' | 'core' | 'premium' | 'favorites';

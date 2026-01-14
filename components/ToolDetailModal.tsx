@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Text, Modal, Pressable, StyleSheet, Linking, Platform } from 'react-native';
 import { Tool } from '@/types/tool';
 import { useColors } from '@/hooks/use-colors';
+import { FavoriteButton } from './FavoriteButton';
 import * as Haptics from 'expo-haptics';
 import Animated, {
   useAnimatedStyle,
@@ -133,17 +134,20 @@ export function ToolDetailModal({ tool, visible, onClose }: ToolDetailModalProps
               </View>
             )}
 
-            {/* Tool Name */}
-            <Text
-              style={[
-                styles.name,
-                {
-                  color: colors.foreground,
-                },
-              ]}
-            >
-              {tool.name}
-            </Text>
+            {/* Tool Name with Favorite Button */}
+            <View style={styles.nameContainer}>
+              <Text
+                style={[
+                  styles.name,
+                  {
+                    color: colors.foreground,
+                  },
+                ]}
+              >
+                {tool.name}
+              </Text>
+              <FavoriteButton toolId={tool.id} size={28} />
+            </View>
 
             {/* Category */}
             <Text
@@ -251,10 +255,17 @@ const styles = StyleSheet.create({
     color: '#FFFFFF',
     letterSpacing: 0.5,
   },
+  nameContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    marginBottom: 8,
+    gap: 12,
+  },
   name: {
+    flex: 1,
     fontSize: 28,
     fontWeight: 'bold',
-    marginBottom: 8,
     letterSpacing: 0.3,
   },
   category: {

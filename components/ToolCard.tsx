@@ -2,6 +2,7 @@ import React from 'react';
 import { View, Text, Pressable, StyleSheet, Platform } from 'react-native';
 import { Tool } from '@/types/tool';
 import { useColors } from '@/hooks/use-colors';
+import { FavoriteButton } from './FavoriteButton';
 import * as Haptics from 'expo-haptics';
 import Animated, {
   useAnimatedStyle,
@@ -25,6 +26,7 @@ const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
  * - Press animation with scale feedback
  * - Premium badge for premium tools
  * - Category indicator
+ * - Favorite button
  * - Organic Tech aesthetic
  */
 export function ToolCard({ tool, onPress, delay = 0 }: ToolCardProps) {
@@ -81,44 +83,52 @@ export function ToolCard({ tool, onPress, delay = 0 }: ToolCardProps) {
         </View>
       )}
 
-      {/* Tool Name */}
-      <Text
-        style={[
-          styles.name,
-          {
-            color: colors.foreground,
-          },
-        ]}
-        numberOfLines={2}
-      >
-        {tool.name}
-      </Text>
+      {/* Content */}
+      <View style={styles.content}>
+        {/* Header with Title and Favorite Button */}
+        <View style={styles.header}>
+          <Text
+            style={[
+              styles.title,
+              {
+                color: colors.foreground,
+              },
+            ]}
+            numberOfLines={2}
+          >
+            {tool.name}
+          </Text>
+          <View style={styles.favoriteContainer}>
+            <FavoriteButton toolId={tool.id} size={20} />
+          </View>
+        </View>
 
-      {/* Category */}
-      <Text
-        style={[
-          styles.category,
-          {
-            color: colors.muted,
-          },
-        ]}
-        numberOfLines={1}
-      >
-        {tool.category}
-      </Text>
+        {/* Category */}
+        <Text
+          style={[
+            styles.category,
+            {
+              color: colors.muted,
+            },
+          ]}
+          numberOfLines={1}
+        >
+          {tool.category}
+        </Text>
 
-      {/* Description */}
-      <Text
-        style={[
-          styles.description,
-          {
-            color: colors.muted,
-          },
-        ]}
-        numberOfLines={3}
-      >
-        {tool.description}
-      </Text>
+        {/* Description */}
+        <Text
+          style={[
+            styles.description,
+            {
+              color: colors.muted,
+            },
+          ]}
+          numberOfLines={3}
+        >
+          {tool.description}
+        </Text>
+      </View>
     </AnimatedPressable>
   );
 }
@@ -146,17 +156,31 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     alignItems: 'center',
     justifyContent: 'center',
+    zIndex: 1,
   },
   premiumText: {
     fontSize: 14,
     color: '#FFFFFF',
     fontWeight: 'bold',
   },
-  name: {
+  content: {
+    flex: 1,
+  },
+  header: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    justifyContent: 'space-between',
+    marginBottom: 4,
+    gap: 8,
+  },
+  title: {
+    flex: 1,
     fontSize: 16,
     fontWeight: '600',
-    marginBottom: 4,
     letterSpacing: 0.2,
+  },
+  favoriteContainer: {
+    marginTop: -4,
   },
   category: {
     fontSize: 12,

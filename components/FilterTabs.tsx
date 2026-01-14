@@ -18,6 +18,7 @@ const filters: { label: string; value: FilterType }[] = [
   { label: 'All Tools', value: 'all' },
   { label: 'Core Library', value: 'core' },
   { label: 'Premium Vault', value: 'premium' },
+  { label: 'Favorites', value: 'favorites' },
 ];
 
 const AnimatedPressable = Animated.createAnimatedComponent(Pressable);

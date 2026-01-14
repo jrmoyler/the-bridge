@@ -8,9 +8,11 @@ import { ToolCard } from '@/components/ToolCard';
 import { HolographicCard } from '@/components/HolographicCard';
 import { ToolDetailModal } from '@/components/ToolDetailModal';
 import { OnboardingTour } from '@/components/OnboardingTour';
-import { tools, getToolCountByCategory } from '@/data/tools';
+import { SortMenu, SortOption } from '@/components/SortMenu';
+import { tools, getToolsByCategory } from '@/data/tools';
 import { Tool, FilterType, ToolCategory } from '@/types/tool';
 import { useColors } from '@/hooks/use-colors';
+import { useFavorites } from '@/lib/favorites-context';
 import Fuse from 'fuse.js';
 
 /**
@@ -25,14 +27,23 @@ import Fuse from 'fuse.js';
  */
 export default function HomeScreen() {
   const colors = useColors();
+  const { favorites } = useFavorites();
   const [searchQuery, setSearchQuery] = useState('');
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
   const [activeCategory, setActiveCategory] = useState<ToolCategory | 'all'>('all');
   const [selectedTool, setSelectedTool] = useState<Tool | null>(null);
   const [refreshing, setRefreshing] = useState(false);
+  const [sortOption, setSortOption] = useState<SortOption>('default');
+  const [sortMenuVisible, setSortMenuVisible] = useState(false);
 
   // Get tool counts by category
-  const toolCounts = useMemo(() => getToolCountByCategory(), []);
+  const toolCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: tools.length };
+    tools.forEach(tool => {
+      counts[tool.category] = (counts[tool.category] || 0) + 1;
+    });
+    return counts;
+  }, []);
 
   // Configure Fuse.js for fuzzy search
   const fuse = useMemo(
@@ -49,11 +60,13 @@ export default function HomeScreen() {
   const filteredTools = useMemo(() => {
     let result = tools;
 
-    // Apply premium/core filter
+    // Apply premium/core/favorites filter
     if (activeFilter === 'core') {
       result = result.filter((t) => !t.isPremium);
     } else if (activeFilter === 'premium') {
       result = result.filter((t) => t.isPremium);
+    } else if (activeFilter === 'favorites') {
+      result = result.filter((t) => favorites.has(t.id));
     }
 
     // Apply category filter
@@ -66,6 +79,22 @@ export default function HomeScreen() {
       const searchResults = fuse.search(searchQuery);
       const searchedIds = new Set(searchResults.map((r) => r.item.id));
       result = result.filter((t) => searchedIds.has(t.id));
+    }
+
+    // Apply sorting
+    if (sortOption === 'a-z') {
+      result = [...result].sort((a, b) => a.name.localeCompare(b.name));
+    } else if (sortOption === 'z-a') {
+      result = [...result].sort((a, b) => b.name.localeCompare(a.name));
+    } else if (sortOption === 'popular') {
+      // Premium tools first, then by name
+      result = [...result].sort((a, b) => {
+        if (a.isPremium !== b.isPremium) return a.isPremium ? -1 : 1;
+        return a.name.localeCompare(b.name);
+      });
+    } else if (sortOption === 'recent') {
+      // Reverse order (assuming later in array = more recent)
+      result = [...result].reverse();
     }
 
     return result;
@@ -184,6 +213,14 @@ export default function HomeScreen() {
         visible={!!selectedTool}
         onClose={handleModalClose}
       />
+
+      {/* Sort Menu */}
+      <SortMenu
+        visible={sortMenuVisible}
+        activeSortOption={sortOption}
+        onSortChange={setSortOption}
+        onClose={() => setSortMenuVisible(false)}
+      />
     </ScreenContainer>
   );
 }
@@ -193,9 +230,26 @@ const styles = StyleSheet.create({
     flex: 1,
     paddingHorizontal: 16,
   },
-  searchContainer: {
+  searchRow: {
+    flexDirection: 'row',
+    gap: 12,
     paddingTop: 16,
     paddingBottom: 16,
+  },
+  searchContainer: {
+    flex: 1,
+  },
+  sortButton: {
+    width: 48,
+    height: 48,
+    borderRadius: 12,
+    borderWidth: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  sortIcon: {
+    fontSize: 24,
+    fontWeight: '600',
   },
   filterContainer: {
     paddingBottom: 12,
