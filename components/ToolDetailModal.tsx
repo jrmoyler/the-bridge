@@ -184,7 +184,7 @@ export function ToolDetailModal({ tool, visible, onClose }: ToolDetailModalProps
                 },
               ]}
             >
-              <Text style={styles.buttonText}>Visit Tool</Text>
+              <Text style={styles.buttonText}>Open Tool →</Text>
             </Pressable>
 
             {/* Close Button */}

@@ -1,8 +1,9 @@
 import React from 'react';
-import { View, Text, Pressable, StyleSheet, Platform } from 'react-native';
+import { View, Text, Pressable, StyleSheet, Platform, Linking, TouchableOpacity } from 'react-native';
 import { Tool } from '@/types/tool';
 import { useColors } from '@/hooks/use-colors';
 import { FavoriteButton } from './FavoriteButton';
+import { LogoImage } from './LogoImage';
 import * as Haptics from 'expo-haptics';
 import Animated, {
   useAnimatedStyle,
@@ -88,9 +89,7 @@ export function ToolCard({ tool, onPress, delay = 0 }: ToolCardProps) {
         {/* Logo and Header */}
         <View style={styles.topSection}>
           {/* Tool Logo */}
-          <View style={[styles.logoContainer, { backgroundColor: colors.background }]}>
-            <Text style={styles.logo}>{tool.logo || '🔧'}</Text>
-          </View>
+          <LogoImage logo={tool.logo || '🔧'} size={48} fallbackEmoji="🔧" />
           
           {/* Header with Title and Favorite Button */}
           <View style={styles.header}>
@@ -136,6 +135,26 @@ export function ToolCard({ tool, onPress, delay = 0 }: ToolCardProps) {
         >
           {tool.description}
         </Text>
+
+        {/* Open Tool Button */}
+        <TouchableOpacity
+          style={[
+            styles.openButton,
+            {
+              backgroundColor: colors.primary,
+            },
+          ]}
+          onPress={(e) => {
+            e.stopPropagation();
+            Linking.openURL(tool.url);
+            if (Platform.OS !== 'web') {
+              Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+            }
+          }}
+          activeOpacity={0.8}
+        >
+          <Text style={styles.openButtonText}>Open Tool →</Text>
+        </TouchableOpacity>
       </View>
     </AnimatedPressable>
   );
@@ -221,5 +240,20 @@ const styles = StyleSheet.create({
     fontSize: 13,
     lineHeight: 18,
     fontWeight: '400',
+    marginBottom: 12,
+  },
+  openButton: {
+    paddingVertical: 10,
+    paddingHorizontal: 16,
+    borderRadius: 8,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginTop: 4,
+  },
+  openButtonText: {
+    color: '#FFFFFF',
+    fontSize: 14,
+    fontWeight: '600',
+    letterSpacing: 0.3,
   },
 });

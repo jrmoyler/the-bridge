@@ -17,7 +17,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.midjourney.com",
-    logo: "🎨",
+    logo: "https://www.midjourney.com/apple-touch-icon.png",
   },
   {
     id: "tool-0002",
@@ -27,7 +27,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://openai.com/dall-e-3",
-    logo: "🎨",
+    logo: "https://cdn.oaistatic.com/_next/static/media/apple-touch-icon.82af6fe1.png",
   },
   {
     id: "tool-0003",
@@ -37,7 +37,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://stability.ai",
-    logo: "🎨",
+    logo: "https://stability.ai/favicon.ico",
   },
   {
     id: "tool-0004",
@@ -47,7 +47,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://leonardo.ai",
-    logo: "🎨",
+    logo: "https://leonardo.ai/favicon.ico",
   },
   {
     id: "tool-0005",
@@ -167,7 +167,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://chat.openai.com",
-    logo: "✍️",
+    logo: "https://cdn.oaistatic.com/_next/static/media/apple-touch-icon.82af6fe1.png",
   },
   {
     id: "tool-0017",
@@ -177,7 +177,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://claude.ai",
-    logo: "✍️",
+    logo: "https://claude.ai/images/claude_app_icon.png",
   },
   {
     id: "tool-0018",
@@ -187,7 +187,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.jasper.ai",
-    logo: "✍️",
+    logo: "https://www.jasper.ai/favicon.ico",
   },
   {
     id: "tool-0019",
@@ -197,7 +197,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.copy.ai",
-    logo: "✍️",
+    logo: "https://www.copy.ai/favicon.ico",
   },
   {
     id: "tool-0020",
@@ -217,7 +217,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.grammarly.com",
-    logo: "✍️",
+    logo: "https://static.grammarly.com/assets/files/efe8a7edb4c1f4f7a017b63e1e8a5c39/favicon.svg",
   },
   {
     id: "tool-0022",
@@ -237,7 +237,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.notion.so/product/ai",
-    logo: "✍️",
+    logo: "https://www.notion.so/images/favicon.ico",
   },
   {
     id: "tool-0024",
@@ -317,7 +317,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://github.com/features/copilot",
-    logo: "💻",
+    logo: "https://github.githubassets.com/favicons/favicon.svg",
   },
   {
     id: "tool-0032",
@@ -487,7 +487,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.synthesia.io",
-    logo: "🎬",
+    logo: "https://www.synthesia.io/favicon.ico",
   },
   {
     id: "tool-0049",
@@ -507,7 +507,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.descript.com",
-    logo: "🎬",
+    logo: "https://www.descript.com/favicon.ico",
   },
   {
     id: "tool-0051",
@@ -617,7 +617,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://elevenlabs.io",
-    logo: "🎵",
+    logo: "https://elevenlabs.io/favicon.ico",
   },
   {
     id: "tool-0062",
@@ -917,7 +917,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.notion.so",
-    logo: "⚡",
+    logo: "https://www.notion.so/images/favicon.ico",
   },
   {
     id: "tool-0092",
@@ -1367,7 +1367,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.jasper.ai",
-    logo: "📢",
+    logo: "https://www.jasper.ai/favicon.ico",
   },
   {
     id: "tool-0137",
@@ -1377,7 +1377,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.copy.ai",
-    logo: "📢",
+    logo: "https://www.copy.ai/favicon.ico",
   },
   {
     id: "tool-0138",
@@ -5707,7 +5707,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.descript.com",
-    logo: "🎵",
+    logo: "https://www.descript.com/favicon.ico",
   },
   {
     id: "tool-0571",
