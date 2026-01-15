@@ -14,11 +14,11 @@ interface FilterTabsProps {
   onFilterChange: (filter: FilterType) => void;
 }
 
-const filters: { label: string; value: FilterType }[] = [
-  { label: 'All Tools', value: 'all' },
-  { label: 'Core Library', value: 'core' },
-  { label: 'Premium Vault', value: 'premium' },
-  { label: 'Favorites', value: 'favorites' },
+const filters: { label: string; value: FilterType; icon: string }[] = [
+  { label: 'All Tools', value: 'all', icon: '🌐' },
+  { label: 'Core Library', value: 'core', icon: '📚' },
+  { label: 'Premium Vault', value: 'premium', icon: '✦' },
+  { label: 'Favorites', value: 'favorites', icon: '❤️' },
 ];
 
 const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
@@ -54,6 +54,7 @@ export function FilterTabs({ activeFilter, onFilterChange }: FilterTabsProps) {
         <TabButton
           key={filter.value}
           label={filter.label}
+          icon={filter.icon}
           isActive={activeFilter === filter.value}
           onPress={() => handlePress(filter.value)}
           colors={colors}
@@ -65,12 +66,13 @@ export function FilterTabs({ activeFilter, onFilterChange }: FilterTabsProps) {
 
 interface TabButtonProps {
   label: string;
+  icon: string;
   isActive: boolean;
   onPress: () => void;
   colors: ReturnType<typeof useColors>;
 }
 
-function TabButton({ label, isActive, onPress, colors }: TabButtonProps) {
+function TabButton({ label, icon, isActive, onPress, colors }: TabButtonProps) {
   const scale = useSharedValue(1);
 
   const handlePressIn = () => {
@@ -99,16 +101,19 @@ function TabButton({ label, isActive, onPress, colors }: TabButtonProps) {
         animatedStyle,
       ]}
     >
-      <Text
-        style={[
-          styles.tabText,
-          {
-            color: isActive ? '#FFFFFF' : colors.foreground,
-          },
-        ]}
-      >
-        {label}
-      </Text>
+      <View style={styles.tabContent}>
+        <Text style={styles.tabIcon}>{icon}</Text>
+        <Text
+          style={[
+            styles.tabText,
+            {
+              color: isActive ? '#FFFFFF' : colors.foreground,
+            },
+          ]}
+        >
+          {label}
+        </Text>
+      </View>
     </AnimatedPressable>
   );
 }
@@ -123,6 +128,14 @@ const styles = StyleSheet.create({
     paddingVertical: 10,
     borderRadius: 20,
     borderWidth: 1.5,
+  },
+  tabContent: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 6,
+  },
+  tabIcon: {
+    fontSize: 16,
   },
   tabText: {
     fontSize: 14,

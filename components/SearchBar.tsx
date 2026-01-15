@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { View, TextInput, StyleSheet, Platform } from 'react-native';
-import { IconSymbol } from '@/components/ui/icon-symbol';
+import { View, TextInput, StyleSheet, Platform, Pressable, Text } from 'react-native';
 import { useColors } from '@/hooks/use-colors';
 import Animated, {
   useAnimatedStyle,
@@ -20,11 +19,13 @@ interface SearchBarProps {
  * 
  * Features:
  * - Real-time search with debouncing
+ * - Clear button when text is entered
  * - Animated focus state with subtle glow
  * - Haptic feedback on interaction
  * - Organic Tech aesthetic
+ * - Search icon that changes based on state
  */
-export function SearchBar({ onSearch, placeholder = 'Ask the Concierge...' }: SearchBarProps) {
+export function SearchBar({ onSearch, placeholder = '🔍 Ask the Concierge anything...' }: SearchBarProps) {
   const colors = useColors();
   const [query, setQuery] = useState('');
   const [isFocused, setIsFocused] = useState(false);
@@ -52,8 +53,16 @@ export function SearchBar({ onSearch, placeholder = 'Ask the Concierge...' }: Se
     focusAnim.value = withTiming(0, { duration: 250 });
   };
 
+  const handleClear = () => {
+    setQuery('');
+    onSearch('');
+    if (Platform.OS !== 'web') {
+      Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
+    }
+  };
+
   const animatedContainerStyle = useAnimatedStyle(() => {
-    const scale = interpolate(focusAnim.value, [0, 1], [1, 1.02]);
+    const scale = interpolate(focusAnim.value, [0, 1], [1, 1.01]);
     const borderOpacity = interpolate(focusAnim.value, [0, 1], [0.3, 1]);
     
     return {
@@ -73,12 +82,12 @@ export function SearchBar({ onSearch, placeholder = 'Ask the Concierge...' }: Se
         animatedContainerStyle,
       ]}
     >
-      <IconSymbol
-        name="house.fill"
-        size={20}
-        color={isFocused ? colors.primary : colors.muted}
-        style={styles.icon}
-      />
+      {/* Search Icon */}
+      <Text style={styles.searchIcon}>
+        {query.length > 0 ? '✨' : '🔍'}
+      </Text>
+      
+      {/* Text Input */}
       <TextInput
         value={query}
         onChangeText={setQuery}
@@ -96,6 +105,22 @@ export function SearchBar({ onSearch, placeholder = 'Ask the Concierge...' }: Se
         autoCapitalize="none"
         autoCorrect={false}
       />
+      
+      {/* Clear Button */}
+      {query.length > 0 && (
+        <Pressable
+          onPress={handleClear}
+          style={({ pressed }) => [
+            styles.clearButton,
+            {
+              backgroundColor: colors.border,
+              opacity: pressed ? 0.6 : 1,
+            },
+          ]}
+        >
+          <Text style={styles.clearIcon}>×</Text>
+        </Pressable>
+      )}
     </Animated.View>
   );
 }
@@ -113,7 +138,8 @@ const styles = StyleSheet.create({
     shadowRadius: 8,
     elevation: 4,
   },
-  icon: {
+  searchIcon: {
+    fontSize: 20,
     marginRight: 12,
   },
   input: {
@@ -121,5 +147,19 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: '500',
     letterSpacing: 0.3,
+  },
+  clearButton: {
+    width: 24,
+    height: 24,
+    borderRadius: 12,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginLeft: 8,
+  },
+  clearIcon: {
+    fontSize: 20,
+    fontWeight: '600',
+    color: '#666',
+    lineHeight: 20,
   },
 });

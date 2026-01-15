@@ -15,20 +15,20 @@ interface CategoryFilterProps {
   toolCounts: Record<string, number>;
 }
 
-const categories: Array<{ label: string; value: ToolCategory | 'all' }> = [
-  { label: 'All', value: 'all' },
-  { label: 'Image', value: 'Image Generation' },
-  { label: 'Writing', value: 'Writing' },
-  { label: 'Code', value: 'Code' },
-  { label: 'Video', value: 'Video' },
-  { label: 'Audio', value: 'Audio' },
-  { label: 'Research', value: 'Research' },
-  { label: 'Productivity', value: 'Productivity' },
-  { label: 'Design', value: 'Design' },
-  { label: 'Data', value: 'Data Analysis' },
-  { label: 'Marketing', value: 'Marketing' },
-  { label: 'Education', value: 'Education' },
-  { label: 'Other', value: 'Other' },
+const categories: Array<{ label: string; value: ToolCategory | 'all'; icon: string }> = [
+  { label: 'All', value: 'all', icon: '🌐' },
+  { label: 'Image', value: 'Image Generation', icon: '🎨' },
+  { label: 'Writing', value: 'Writing', icon: '✍️' },
+  { label: 'Code', value: 'Code', icon: '💻' },
+  { label: 'Video', value: 'Video', icon: '🎬' },
+  { label: 'Audio', value: 'Audio', icon: '🎵' },
+  { label: 'Research', value: 'Research', icon: '🔬' },
+  { label: 'Productivity', value: 'Productivity', icon: '⚡' },
+  { label: 'Design', value: 'Design', icon: '🎭' },
+  { label: 'Data', value: 'Data Analysis', icon: '📊' },
+  { label: 'Marketing', value: 'Marketing', icon: '📢' },
+  { label: 'Education', value: 'Education', icon: '📚' },
+  { label: 'Other', value: 'Other', icon: '🔧' },
 ];
 
 const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
@@ -74,6 +74,7 @@ export function CategoryFilter({ activeCategory, onCategoryChange, toolCounts }:
         <CategoryChip
           key={category.value}
           label={category.label}
+          icon={category.icon}
           count={getCount(category.value)}
           isActive={activeCategory === category.value}
           onPress={() => handlePress(category.value)}
@@ -86,13 +87,14 @@ export function CategoryFilter({ activeCategory, onCategoryChange, toolCounts }:
 
 interface CategoryChipProps {
   label: string;
+  icon: string;
   count: number;
   isActive: boolean;
   onPress: () => void;
   colors: ReturnType<typeof useColors>;
 }
 
-function CategoryChip({ label, count, isActive, onPress, colors }: CategoryChipProps) {
+function CategoryChip({ label, icon, count, isActive, onPress, colors }: CategoryChipProps) {
   const scale = useSharedValue(1);
 
   const handlePressIn = () => {
@@ -121,6 +123,7 @@ function CategoryChip({ label, count, isActive, onPress, colors }: CategoryChipP
         animatedStyle,
       ]}
     >
+      <Text style={styles.chipIcon}>{icon}</Text>
       <Text
         style={[
           styles.chipLabel,
@@ -162,12 +165,15 @@ const styles = StyleSheet.create({
   chip: {
     flexDirection: 'row',
     alignItems: 'center',
-    paddingLeft: 16,
+    paddingLeft: 12,
     paddingRight: 12,
     paddingVertical: 8,
     borderRadius: 20,
     borderWidth: 1.5,
-    gap: 8,
+    gap: 6,
+  },
+  chipIcon: {
+    fontSize: 14,
   },
   chipLabel: {
     fontSize: 13,
