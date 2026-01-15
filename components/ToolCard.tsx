@@ -85,21 +85,29 @@ export function ToolCard({ tool, onPress, delay = 0 }: ToolCardProps) {
 
       {/* Content */}
       <View style={styles.content}>
-        {/* Header with Title and Favorite Button */}
-        <View style={styles.header}>
-          <Text
-            style={[
-              styles.title,
-              {
-                color: colors.foreground,
-              },
-            ]}
-            numberOfLines={2}
-          >
-            {tool.name}
-          </Text>
-          <View style={styles.favoriteContainer}>
-            <FavoriteButton toolId={tool.id} size={20} />
+        {/* Logo and Header */}
+        <View style={styles.topSection}>
+          {/* Tool Logo */}
+          <View style={[styles.logoContainer, { backgroundColor: colors.background }]}>
+            <Text style={styles.logo}>{tool.logo || '🔧'}</Text>
+          </View>
+          
+          {/* Header with Title and Favorite Button */}
+          <View style={styles.header}>
+            <Text
+              style={[
+                styles.title,
+                {
+                  color: colors.foreground,
+                },
+              ]}
+              numberOfLines={2}
+            >
+              {tool.name}
+            </Text>
+            <View style={styles.favoriteContainer}>
+              <FavoriteButton toolId={tool.id} size={20} />
+            </View>
           </View>
         </View>
 
@@ -166,11 +174,31 @@ const styles = StyleSheet.create({
   content: {
     flex: 1,
   },
+  topSection: {
+    flexDirection: 'row',
+    alignItems: 'flex-start',
+    gap: 12,
+    marginBottom: 8,
+  },
+  logoContainer: {
+    width: 48,
+    height: 48,
+    borderRadius: 12,
+    alignItems: 'center',
+    justifyContent: 'center',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.1,
+    shadowRadius: 2,
+    elevation: 1,
+  },
+  logo: {
+    fontSize: 28,
+  },
   header: {
+    flex: 1,
     flexDirection: 'row',
     alignItems: 'flex-start',
     justifyContent: 'space-between',
-    marginBottom: 4,
     gap: 8,
   },
   title: {

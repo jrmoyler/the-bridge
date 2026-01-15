@@ -17,6 +17,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.midjourney.com",
+    logo: "🎨",
   },
   {
     id: "tool-0002",
@@ -26,6 +27,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://openai.com/dall-e-3",
+    logo: "🎨",
   },
   {
     id: "tool-0003",
@@ -35,6 +37,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://stability.ai",
+    logo: "🎨",
   },
   {
     id: "tool-0004",
@@ -44,6 +47,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://leonardo.ai",
+    logo: "🎨",
   },
   {
     id: "tool-0005",
@@ -53,6 +57,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://ideogram.ai",
+    logo: "🎨",
   },
   {
     id: "tool-0006",
@@ -62,6 +67,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://flux.ai",
+    logo: "🎨",
   },
   {
     id: "tool-0007",
@@ -71,6 +77,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.adobe.com/products/firefly.html",
+    logo: "🎨",
   },
   {
     id: "tool-0008",
@@ -80,6 +87,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.canva.com",
+    logo: "🎨",
   },
   {
     id: "tool-0009",
@@ -89,6 +97,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://runwayml.com",
+    logo: "🎨",
   },
   {
     id: "tool-0010",
@@ -98,6 +107,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.artbreeder.com",
+    logo: "🎨",
   },
   {
     id: "tool-0011",
@@ -107,6 +117,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://nightcafe.studio",
+    logo: "🎨",
   },
   {
     id: "tool-0012",
@@ -116,6 +127,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.craiyon.com",
+    logo: "🎨",
   },
   {
     id: "tool-0013",
@@ -125,6 +137,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://dreamstudio.ai",
+    logo: "🎨",
   },
   {
     id: "tool-0014",
@@ -134,6 +147,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://playgroundai.com",
+    logo: "🎨",
   },
   {
     id: "tool-0015",
@@ -143,6 +157,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://lexica.art",
+    logo: "🎨",
   },
   {
     id: "tool-0016",
@@ -152,6 +167,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://chat.openai.com",
+    logo: "✍️",
   },
   {
     id: "tool-0017",
@@ -161,6 +177,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://claude.ai",
+    logo: "✍️",
   },
   {
     id: "tool-0018",
@@ -170,6 +187,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.jasper.ai",
+    logo: "✍️",
   },
   {
     id: "tool-0019",
@@ -179,6 +197,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.copy.ai",
+    logo: "✍️",
   },
   {
     id: "tool-0020",
@@ -188,6 +207,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://writesonic.com",
+    logo: "✍️",
   },
   {
     id: "tool-0021",
@@ -197,6 +217,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.grammarly.com",
+    logo: "✍️",
   },
   {
     id: "tool-0022",
@@ -206,6 +227,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://quillbot.com",
+    logo: "✍️",
   },
   {
     id: "tool-0023",
@@ -215,6 +237,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.notion.so/product/ai",
+    logo: "✍️",
   },
   {
     id: "tool-0024",
@@ -224,6 +247,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://rytr.me",
+    logo: "✍️",
   },
   {
     id: "tool-0025",
@@ -233,6 +257,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.wordtune.com",
+    logo: "✍️",
   },
   {
     id: "tool-0026",
@@ -242,6 +267,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://hemingwayapp.com",
+    logo: "✍️",
   },
   {
     id: "tool-0027",
@@ -251,6 +277,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://prowritingaid.com",
+    logo: "✍️",
   },
   {
     id: "tool-0028",
@@ -260,6 +287,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.sudowrite.com",
+    logo: "✍️",
   },
   {
     id: "tool-0029",
@@ -269,6 +297,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://anyword.com",
+    logo: "✍️",
   },
   {
     id: "tool-0030",
@@ -278,6 +307,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.frase.io",
+    logo: "✍️",
   },
   {
     id: "tool-0031",
@@ -287,6 +317,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://github.com/features/copilot",
+    logo: "💻",
   },
   {
     id: "tool-0032",
@@ -296,6 +327,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://cursor.sh",
+    logo: "💻",
   },
   {
     id: "tool-0033",
@@ -305,6 +337,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.tabnine.com",
+    logo: "💻",
   },
   {
     id: "tool-0034",
@@ -314,6 +347,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://codeium.com",
+    logo: "💻",
   },
   {
     id: "tool-0035",
@@ -323,6 +357,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://replit.com/site/ghostwriter",
+    logo: "💻",
   },
   {
     id: "tool-0036",
@@ -332,6 +367,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://aws.amazon.com/codewhisperer",
+    logo: "💻",
   },
   {
     id: "tool-0037",
@@ -341,6 +377,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://sourcegraph.com/cody",
+    logo: "💻",
   },
   {
     id: "tool-0038",
@@ -350,6 +387,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.phind.com",
+    logo: "💻",
   },
   {
     id: "tool-0039",
@@ -359,6 +397,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://codegpt.co",
+    logo: "💻",
   },
   {
     id: "tool-0040",
@@ -368,6 +407,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.blackbox.ai",
+    logo: "💻",
   },
   {
     id: "tool-0041",
@@ -377,6 +417,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://pieces.app",
+    logo: "💻",
   },
   {
     id: "tool-0042",
@@ -386,6 +427,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://mintlify.com",
+    logo: "💻",
   },
   {
     id: "tool-0043",
@@ -395,6 +437,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://openai.com/blog/openai-codex",
+    logo: "💻",
   },
   {
     id: "tool-0044",
@@ -404,6 +447,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://bito.ai",
+    logo: "💻",
   },
   {
     id: "tool-0045",
@@ -413,6 +457,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://mutable.ai",
+    logo: "💻",
   },
   {
     id: "tool-0046",
@@ -422,6 +467,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://runwayml.com/ai-magic-tools/gen-2",
+    logo: "🎬",
   },
   {
     id: "tool-0047",
@@ -431,6 +477,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://pika.art",
+    logo: "🎬",
   },
   {
     id: "tool-0048",
@@ -440,6 +487,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.synthesia.io",
+    logo: "🎬",
   },
   {
     id: "tool-0049",
@@ -449,6 +497,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.heygen.com",
+    logo: "🎬",
   },
   {
     id: "tool-0050",
@@ -458,6 +507,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.descript.com",
+    logo: "🎬",
   },
   {
     id: "tool-0051",
@@ -467,6 +517,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://pictory.ai",
+    logo: "🎬",
   },
   {
     id: "tool-0052",
@@ -476,6 +527,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://invideo.io",
+    logo: "🎬",
   },
   {
     id: "tool-0053",
@@ -485,6 +537,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://fliki.ai",
+    logo: "🎬",
   },
   {
     id: "tool-0054",
@@ -494,6 +547,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://lumen5.com",
+    logo: "🎬",
   },
   {
     id: "tool-0055",
@@ -503,6 +557,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.kapwing.com",
+    logo: "🎬",
   },
   {
     id: "tool-0056",
@@ -512,6 +567,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.opus.pro",
+    logo: "🎬",
   },
   {
     id: "tool-0057",
@@ -521,6 +577,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://vidyo.ai",
+    logo: "🎬",
   },
   {
     id: "tool-0058",
@@ -530,6 +587,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://filmora.wondershare.com",
+    logo: "🎬",
   },
   {
     id: "tool-0059",
@@ -539,6 +597,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.veed.io",
+    logo: "🎬",
   },
   {
     id: "tool-0060",
@@ -548,6 +607,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.steve.ai",
+    logo: "🎬",
   },
   {
     id: "tool-0061",
@@ -557,6 +617,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://elevenlabs.io",
+    logo: "🎵",
   },
   {
     id: "tool-0062",
@@ -566,6 +627,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://murf.ai",
+    logo: "🎵",
   },
   {
     id: "tool-0063",
@@ -575,6 +637,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.descript.com/overdub",
+    logo: "🎵",
   },
   {
     id: "tool-0064",
@@ -584,6 +647,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.resemble.ai",
+    logo: "🎵",
   },
   {
     id: "tool-0065",
@@ -593,6 +657,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://play.ht",
+    logo: "🎵",
   },
   {
     id: "tool-0066",
@@ -602,6 +667,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.aiva.ai",
+    logo: "🎵",
   },
   {
     id: "tool-0067",
@@ -611,6 +677,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://soundraw.io",
+    logo: "🎵",
   },
   {
     id: "tool-0068",
@@ -620,6 +687,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://boomy.com",
+    logo: "🎵",
   },
   {
     id: "tool-0069",
@@ -629,6 +697,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://www.suno.ai",
+    logo: "🎵",
   },
   {
     id: "tool-0070",
@@ -638,6 +707,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://www.udio.com",
+    logo: "🎵",
   },
   {
     id: "tool-0071",
@@ -647,6 +717,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://speechify.com",
+    logo: "🎵",
   },
   {
     id: "tool-0072",
@@ -656,6 +727,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://wellsaidlabs.com",
+    logo: "🎵",
   },
   {
     id: "tool-0073",
@@ -665,6 +737,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://replicastudios.com",
+    logo: "🎵",
   },
   {
     id: "tool-0074",
@@ -674,6 +747,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.voicemod.net",
+    logo: "🎵",
   },
   {
     id: "tool-0075",
@@ -683,6 +757,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://krisp.ai",
+    logo: "🎵",
   },
   {
     id: "tool-0076",
@@ -692,6 +767,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.perplexity.ai",
+    logo: "🔬",
   },
   {
     id: "tool-0077",
@@ -701,6 +777,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://consensus.app",
+    logo: "🔬",
   },
   {
     id: "tool-0078",
@@ -710,6 +787,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://elicit.org",
+    logo: "🔬",
   },
   {
     id: "tool-0079",
@@ -719,6 +797,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://scite.ai",
+    logo: "🔬",
   },
   {
     id: "tool-0080",
@@ -728,6 +807,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.semanticscholar.org",
+    logo: "🔬",
   },
   {
     id: "tool-0081",
@@ -737,6 +817,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.researchrabbit.ai",
+    logo: "🔬",
   },
   {
     id: "tool-0082",
@@ -746,6 +827,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.connectedpapers.com",
+    logo: "🔬",
   },
   {
     id: "tool-0083",
@@ -755,6 +837,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.scholarcy.com",
+    logo: "🔬",
   },
   {
     id: "tool-0084",
@@ -764,6 +847,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://iris.ai",
+    logo: "🔬",
   },
   {
     id: "tool-0085",
@@ -773,6 +857,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.lateral.io",
+    logo: "🔬",
   },
   {
     id: "tool-0086",
@@ -782,6 +867,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.litmaps.com",
+    logo: "🔬",
   },
   {
     id: "tool-0087",
@@ -791,6 +877,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://inciteful.xyz",
+    logo: "🔬",
   },
   {
     id: "tool-0088",
@@ -800,6 +887,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://typeset.io",
+    logo: "🔬",
   },
   {
     id: "tool-0089",
@@ -809,6 +897,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.explainpaper.com",
+    logo: "🔬",
   },
   {
     id: "tool-0090",
@@ -818,6 +907,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.chatpdf.com",
+    logo: "🔬",
   },
   {
     id: "tool-0091",
@@ -827,6 +917,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.notion.so",
+    logo: "⚡",
   },
   {
     id: "tool-0092",
@@ -836,6 +927,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://get.mem.ai",
+    logo: "⚡",
   },
   {
     id: "tool-0093",
@@ -845,6 +937,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://reflect.app",
+    logo: "⚡",
   },
   {
     id: "tool-0094",
@@ -854,6 +947,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://otter.ai",
+    logo: "⚡",
   },
   {
     id: "tool-0095",
@@ -863,6 +957,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://fireflies.ai",
+    logo: "⚡",
   },
   {
     id: "tool-0096",
@@ -872,6 +967,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://tactiq.io",
+    logo: "⚡",
   },
   {
     id: "tool-0097",
@@ -881,6 +977,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.usemotion.com",
+    logo: "⚡",
   },
   {
     id: "tool-0098",
@@ -890,6 +987,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://reclaim.ai",
+    logo: "⚡",
   },
   {
     id: "tool-0099",
@@ -899,6 +997,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.getclockwise.com",
+    logo: "⚡",
   },
   {
     id: "tool-0100",
@@ -908,6 +1007,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://superhuman.com",
+    logo: "⚡",
   },
   {
     id: "tool-0101",
@@ -917,6 +1017,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://todoist.com",
+    logo: "⚡",
   },
   {
     id: "tool-0102",
@@ -926,6 +1027,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://clickup.com",
+    logo: "⚡",
   },
   {
     id: "tool-0103",
@@ -935,6 +1037,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://asana.com",
+    logo: "⚡",
   },
   {
     id: "tool-0104",
@@ -944,6 +1047,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://zapier.com",
+    logo: "⚡",
   },
   {
     id: "tool-0105",
@@ -953,6 +1057,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.make.com",
+    logo: "⚡",
   },
   {
     id: "tool-0106",
@@ -962,6 +1067,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.figma.com",
+    logo: "🎭",
   },
   {
     id: "tool-0107",
@@ -971,6 +1077,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://uizard.io",
+    logo: "🎭",
   },
   {
     id: "tool-0108",
@@ -980,6 +1087,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://www.usegalileo.ai",
+    logo: "🎭",
   },
   {
     id: "tool-0109",
@@ -989,6 +1097,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.framer.com",
+    logo: "🎭",
   },
   {
     id: "tool-0110",
@@ -998,6 +1107,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.relume.io",
+    logo: "🎭",
   },
   {
     id: "tool-0111",
@@ -1007,6 +1117,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.khroma.co",
+    logo: "🎭",
   },
   {
     id: "tool-0112",
@@ -1016,6 +1127,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://fontjoy.com",
+    logo: "🎭",
   },
   {
     id: "tool-0113",
@@ -1025,6 +1137,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.remove.bg",
+    logo: "🎭",
   },
   {
     id: "tool-0114",
@@ -1034,6 +1147,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://cleanup.pictures",
+    logo: "🎭",
   },
   {
     id: "tool-0115",
@@ -1043,6 +1157,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://vectorizer.ai",
+    logo: "🎭",
   },
   {
     id: "tool-0116",
@@ -1052,6 +1167,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://looka.com",
+    logo: "🎭",
   },
   {
     id: "tool-0117",
@@ -1061,6 +1177,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://brandmark.io",
+    logo: "🎭",
   },
   {
     id: "tool-0118",
@@ -1070,6 +1187,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://designs.ai",
+    logo: "🎭",
   },
   {
     id: "tool-0119",
@@ -1079,6 +1197,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.beautiful.ai",
+    logo: "🎭",
   },
   {
     id: "tool-0120",
@@ -1088,6 +1207,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://tome.app",
+    logo: "🎭",
   },
   {
     id: "tool-0121",
@@ -1097,6 +1217,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://julius.ai",
+    logo: "📊",
   },
   {
     id: "tool-0122",
@@ -1106,6 +1227,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.chatcsv.co",
+    logo: "📊",
   },
   {
     id: "tool-0123",
@@ -1115,6 +1237,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://datachat.ai",
+    logo: "📊",
   },
   {
     id: "tool-0124",
@@ -1124,6 +1247,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.polymersearch.com",
+    logo: "📊",
   },
   {
     id: "tool-0125",
@@ -1133,6 +1257,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://rows.com",
+    logo: "📊",
   },
   {
     id: "tool-0126",
@@ -1142,6 +1267,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://formulabot.com",
+    logo: "📊",
   },
   {
     id: "tool-0127",
@@ -1151,6 +1277,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://sheetplus.ai",
+    logo: "📊",
   },
   {
     id: "tool-0128",
@@ -1160,6 +1287,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.akkio.com",
+    logo: "📊",
   },
   {
     id: "tool-0129",
@@ -1169,6 +1297,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.obviously.ai",
+    logo: "📊",
   },
   {
     id: "tool-0130",
@@ -1178,6 +1307,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://monkeylearn.com",
+    logo: "📊",
   },
   {
     id: "tool-0131",
@@ -1187,6 +1317,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.tableau.com",
+    logo: "📊",
   },
   {
     id: "tool-0132",
@@ -1196,6 +1327,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://powerbi.microsoft.com",
+    logo: "📊",
   },
   {
     id: "tool-0133",
@@ -1205,6 +1337,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.datarobot.com",
+    logo: "📊",
   },
   {
     id: "tool-0134",
@@ -1214,6 +1347,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://h2o.ai",
+    logo: "📊",
   },
   {
     id: "tool-0135",
@@ -1223,6 +1357,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.alteryx.com",
+    logo: "📊",
   },
   {
     id: "tool-0136",
@@ -1232,6 +1367,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.jasper.ai",
+    logo: "📢",
   },
   {
     id: "tool-0137",
@@ -1241,6 +1377,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.copy.ai",
+    logo: "📢",
   },
   {
     id: "tool-0138",
@@ -1250,6 +1387,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.lately.ai",
+    logo: "📢",
   },
   {
     id: "tool-0139",
@@ -1259,6 +1397,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://predis.ai",
+    logo: "📢",
   },
   {
     id: "tool-0140",
@@ -1268,6 +1407,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.trypencil.com",
+    logo: "📢",
   },
   {
     id: "tool-0141",
@@ -1277,6 +1417,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.adcreative.ai",
+    logo: "📢",
   },
   {
     id: "tool-0142",
@@ -1286,6 +1427,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://anyword.com",
+    logo: "📢",
   },
   {
     id: "tool-0143",
@@ -1295,6 +1437,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://www.persado.com",
+    logo: "📢",
   },
   {
     id: "tool-0144",
@@ -1304,6 +1447,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://phrasee.co",
+    logo: "📢",
   },
   {
     id: "tool-0145",
@@ -1313,6 +1457,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.marketmuse.com",
+    logo: "📢",
   },
   {
     id: "tool-0146",
@@ -1322,6 +1467,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://surferseo.com",
+    logo: "📢",
   },
   {
     id: "tool-0147",
@@ -1331,6 +1477,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.semrush.com",
+    logo: "📢",
   },
   {
     id: "tool-0148",
@@ -1340,6 +1487,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://ahrefs.com",
+    logo: "📢",
   },
   {
     id: "tool-0149",
@@ -1349,6 +1497,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.hubspot.com",
+    logo: "📢",
   },
   {
     id: "tool-0150",
@@ -1358,6 +1507,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://mailchimp.com",
+    logo: "📢",
   },
   {
     id: "tool-0151",
@@ -1367,6 +1517,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.khanacademy.org/khan-labs",
+    logo: "📚",
   },
   {
     id: "tool-0152",
@@ -1376,6 +1527,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.duolingo.com",
+    logo: "📚",
   },
   {
     id: "tool-0153",
@@ -1385,6 +1537,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://quizlet.com",
+    logo: "📚",
   },
   {
     id: "tool-0154",
@@ -1394,6 +1547,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://socratic.org",
+    logo: "📚",
   },
   {
     id: "tool-0155",
@@ -1403,6 +1557,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://photomath.com",
+    logo: "📚",
   },
   {
     id: "tool-0156",
@@ -1412,6 +1567,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.wolframalpha.com",
+    logo: "📚",
   },
   {
     id: "tool-0157",
@@ -1421,6 +1577,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.gradescope.com",
+    logo: "📚",
   },
   {
     id: "tool-0158",
@@ -1430,6 +1587,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.cognii.com",
+    logo: "📚",
   },
   {
     id: "tool-0159",
@@ -1439,6 +1597,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.century.tech",
+    logo: "📚",
   },
   {
     id: "tool-0160",
@@ -1448,6 +1607,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://squirrelai.com",
+    logo: "📚",
   },
   {
     id: "tool-0161",
@@ -1457,6 +1617,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.coursera.org",
+    logo: "📚",
   },
   {
     id: "tool-0162",
@@ -1466,6 +1627,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.udemy.com",
+    logo: "📚",
   },
   {
     id: "tool-0163",
@@ -1475,6 +1637,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://brilliant.org",
+    logo: "📚",
   },
   {
     id: "tool-0164",
@@ -1484,6 +1647,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://knowji.com",
+    logo: "📚",
   },
   {
     id: "tool-0165",
@@ -1493,6 +1657,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://elsaspeak.com",
+    logo: "📚",
   },
   {
     id: "gpt-0166",
@@ -1502,6 +1667,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/command-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0167",
@@ -1511,6 +1677,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/recreate-images-gpt",
+    logo: "🎨",
   },
   {
     id: "gpt-0168",
@@ -1520,6 +1687,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/target-audience-persona-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0169",
@@ -1529,6 +1697,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/screenshot-to-code-gpt",
+    logo: "💻",
   },
   {
     id: "gpt-0170",
@@ -1538,6 +1707,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/honest-feedback-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0171",
@@ -1547,6 +1717,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/roast-your-content-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0172",
@@ -1556,6 +1727,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/business-coach-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0173",
@@ -1565,6 +1737,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/community-manager-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0174",
@@ -1574,6 +1747,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/features-benefits-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0175",
@@ -1583,6 +1757,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/product-designer-gpt",
+    logo: "🎭",
   },
   {
     id: "gpt-0176",
@@ -1592,6 +1767,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/hustle-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0177",
@@ -1601,6 +1777,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ai-prompt-generator-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0178",
@@ -1610,6 +1787,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/realism-gpt",
+    logo: "🎨",
   },
   {
     id: "gpt-0179",
@@ -1619,6 +1797,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/logo-maker-gpt",
+    logo: "🎭",
   },
   {
     id: "gpt-0180",
@@ -1628,6 +1807,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/marketing-metrics-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0181",
@@ -1637,6 +1817,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/summarizer-gpt",
+    logo: "🔬",
   },
   {
     id: "gpt-0182",
@@ -1646,6 +1827,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/value-proposition-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0183",
@@ -1655,6 +1837,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/chief-marketing-officer-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0184",
@@ -1664,6 +1847,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/marketing-problem-solving-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0185",
@@ -1673,6 +1857,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/plan-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0186",
@@ -1682,6 +1867,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/customer-interview-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0187",
@@ -1691,6 +1877,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/marketing-task-prioritizer-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0188",
@@ -1700,6 +1887,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/keyword-research-tool-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0189",
@@ -1709,6 +1897,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/seo-analysis-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0190",
@@ -1718,6 +1907,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/seo-opportunities-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0191",
@@ -1727,6 +1917,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/content-planner-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0192",
@@ -1736,6 +1927,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/linkedin-marketing-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0193",
@@ -1745,6 +1937,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/personal-positioning-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0194",
@@ -1754,6 +1947,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/hook-generator-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0195",
@@ -1763,6 +1957,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/tweet-ideas-generator-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0196",
@@ -1772,6 +1967,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/color-palette-creator-gpt",
+    logo: "🎭",
   },
   {
     id: "gpt-0197",
@@ -1781,6 +1977,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/article-title-generator-gpt",
+    logo: "✍️",
   },
   {
     id: "gpt-0198",
@@ -1790,6 +1987,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/social-media-platform-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0199",
@@ -1799,6 +1997,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/file-converter-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0200",
@@ -1808,6 +2007,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/landing-page-optimization-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0201",
@@ -1817,6 +2017,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/startup-valuation-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0202",
@@ -1826,6 +2027,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/marketing-framework-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0203",
@@ -1835,6 +2037,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ai-content-generator-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0204",
@@ -1844,6 +2047,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/pricing-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0205",
@@ -1853,6 +2057,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/pricing-perception-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0206",
@@ -1862,6 +2067,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/market-researcher-gpt",
+    logo: "🔬",
   },
   {
     id: "gpt-0207",
@@ -1871,6 +2077,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/agency-owners-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0208",
@@ -1880,6 +2087,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/product-name-generator-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0209",
@@ -1889,6 +2097,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/impress-me-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0210",
@@ -1898,6 +2107,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/aec-ai-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0211",
@@ -1907,6 +2117,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/gpts-imaginarium",
+    logo: "💻",
   },
   {
     id: "gpt-0212",
@@ -1916,6 +2127,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/fixgpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0213",
@@ -1925,6 +2137,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/api-docs",
+    logo: "💻",
   },
   {
     id: "gpt-0214",
@@ -1934,6 +2147,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/llm-research-storm",
+    logo: "🔬",
   },
   {
     id: "gpt-0215",
@@ -1943,6 +2157,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/embeddedgpt",
+    logo: "💻",
   },
   {
     id: "gpt-0216",
@@ -1952,6 +2167,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/gpt-creator-workshop",
+    logo: "⚡",
   },
   {
     id: "gpt-0217",
@@ -1961,6 +2177,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/gpt-architect",
+    logo: "⚡",
   },
   {
     id: "gpt-0218",
@@ -1970,6 +2187,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/fastgpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0219",
@@ -1979,6 +2197,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/chatgpt-classic",
+    logo: "⚡",
   },
   {
     id: "gpt-0220",
@@ -1988,6 +2207,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/prompty",
+    logo: "⚡",
   },
   {
     id: "gpt-0221",
@@ -1997,6 +2217,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/gpt-searcher",
+    logo: "⚡",
   },
   {
     id: "gpt-0222",
@@ -2006,6 +2227,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/prompt-crafter",
+    logo: "⚡",
   },
   {
     id: "gpt-0223",
@@ -2015,6 +2237,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/prompt-perfector",
+    logo: "⚡",
   },
   {
     id: "gpt-0224",
@@ -2024,6 +2247,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/promptgpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0225",
@@ -2033,6 +2257,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/gpt-enhancer",
+    logo: "⚡",
   },
   {
     id: "gpt-0226",
@@ -2042,6 +2267,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/learn-ai-in-fun-way",
+    logo: "📚",
   },
   {
     id: "gpt-0227",
@@ -2051,6 +2277,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/daily-ai-research-digest",
+    logo: "🔬",
   },
   {
     id: "gpt-0228",
@@ -2060,6 +2287,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/gpt-selector",
+    logo: "⚡",
   },
   {
     id: "gpt-0229",
@@ -2069,6 +2297,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/better-gpt-builder",
+    logo: "⚡",
   },
   {
     id: "gpt-0230",
@@ -2078,6 +2307,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/resourcefinder-gpt",
+    logo: "💻",
   },
   {
     id: "gpt-0231",
@@ -2087,6 +2317,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/promptplz",
+    logo: "⚡",
   },
   {
     id: "gpt-0232",
@@ -2096,6 +2327,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/prompt-engineer",
+    logo: "⚡",
   },
   {
     id: "gpt-0233",
@@ -2105,6 +2337,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/drivegpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0234",
@@ -2114,6 +2347,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/teslagpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0235",
@@ -2123,6 +2357,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/car-repair-advice",
+    logo: "⚡",
   },
   {
     id: "gpt-0236",
@@ -2132,6 +2367,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/prompt-professor",
+    logo: "📚",
   },
   {
     id: "gpt-0237",
@@ -2141,6 +2377,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/seo-mentor",
+    logo: "📢",
   },
   {
     id: "gpt-0238",
@@ -2150,6 +2387,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/chatprd",
+    logo: "⚡",
   },
   {
     id: "gpt-0239",
@@ -2159,6 +2397,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/yc-application-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0240",
@@ -2168,6 +2407,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/business-model-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0241",
@@ -2177,6 +2417,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/product-manager-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0242",
@@ -2186,6 +2427,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ux-copywriting-gpt",
+    logo: "✍️",
   },
   {
     id: "gpt-0243",
@@ -2195,6 +2437,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/super-practical-pm-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0244",
@@ -2204,6 +2447,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/venturegpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0245",
@@ -2213,6 +2457,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/content-helpfulness-seo-analyzer",
+    logo: "📢",
   },
   {
     id: "gpt-0246",
@@ -2222,6 +2467,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/cold-mail",
+    logo: "📢",
   },
   {
     id: "gpt-0247",
@@ -2231,6 +2477,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/business-model-master",
+    logo: "⚡",
   },
   {
     id: "gpt-0248",
@@ -2240,6 +2487,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/gpt-seller",
+    logo: "📢",
   },
   {
     id: "gpt-0249",
@@ -2249,6 +2497,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/inventbot",
+    logo: "⚡",
   },
   {
     id: "gpt-0250",
@@ -2258,6 +2507,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/sellmethispen",
+    logo: "📢",
   },
   {
     id: "gpt-0251",
@@ -2267,6 +2517,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/conversion-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0252",
@@ -2276,6 +2527,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/sales-strategist",
+    logo: "📢",
   },
   {
     id: "gpt-0253",
@@ -2285,6 +2537,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/salesforce-sidekick",
+    logo: "⚡",
   },
   {
     id: "gpt-0254",
@@ -2294,6 +2547,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/adgurus-ppc-gpt",
+    logo: "📢",
   },
   {
     id: "gpt-0255",
@@ -2303,6 +2557,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/devrel-guide",
+    logo: "💻",
   },
   {
     id: "gpt-0256",
@@ -2312,6 +2567,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/business-plan-builder",
+    logo: "⚡",
   },
   {
     id: "gpt-0257",
@@ -2321,6 +2577,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/professional-project-manager",
+    logo: "⚡",
   },
   {
     id: "gpt-0258",
@@ -2330,6 +2587,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/business-idea-sanity-checker",
+    logo: "⚡",
   },
   {
     id: "gpt-0259",
@@ -2339,6 +2597,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/competitor-scout",
+    logo: "🔬",
   },
   {
     id: "gpt-0260",
@@ -2348,6 +2607,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/gantt-chart-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0261",
@@ -2357,6 +2617,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/launch-lander",
+    logo: "⚡",
   },
   {
     id: "gpt-0262",
@@ -2366,6 +2627,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/brand-sprint-facilitator",
+    logo: "📢",
   },
   {
     id: "gpt-0263",
@@ -2375,6 +2637,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/productgpt",
+    logo: "📢",
   },
   {
     id: "gpt-0264",
@@ -2384,6 +2647,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/quicksense",
+    logo: "📊",
   },
   {
     id: "gpt-0265",
@@ -2393,6 +2657,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/seo-bloggpt",
+    logo: "✍️",
   },
   {
     id: "gpt-0266",
@@ -2402,6 +2667,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/press-prep",
+    logo: "📢",
   },
   {
     id: "gpt-0267",
@@ -2411,6 +2677,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/corporate-explorer",
+    logo: "🔬",
   },
   {
     id: "gpt-0268",
@@ -2420,6 +2687,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/risk-averse-technology-company",
+    logo: "⚡",
   },
   {
     id: "gpt-0269",
@@ -2429,6 +2697,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/domains-gpt",
+    logo: "⚡",
   },
   {
     id: "gpt-0270",
@@ -2438,6 +2707,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ga4-implementation-assistant",
+    logo: "📢",
   },
   {
     id: "gpt-0271",
@@ -2447,6 +2717,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/excel-formula-expert",
+    logo: "📊",
   },
   {
     id: "gpt-0272",
@@ -2456,6 +2727,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/data-analyst",
+    logo: "📊",
   },
   {
     id: "gpt-0273",
@@ -2465,6 +2737,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/python",
+    logo: "💻",
   },
   {
     id: "gpt-0274",
@@ -2474,6 +2747,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/code-copilot",
+    logo: "💻",
   },
   {
     id: "gpt-0275",
@@ -2483,6 +2757,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/scholar-gpt",
+    logo: "🔬",
   },
   {
     id: "gpt-0276",
@@ -2492,6 +2767,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ai-pdf",
+    logo: "🔬",
   },
   {
     id: "gpt-0277",
@@ -2501,6 +2777,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/write-for-me",
+    logo: "✍️",
   },
   {
     id: "gpt-0278",
@@ -2510,6 +2787,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/video-gpt",
+    logo: "🎬",
   },
   {
     id: "gpt-0279",
@@ -2519,6 +2797,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/diagrams",
+    logo: "🎭",
   },
   {
     id: "gpt-0280",
@@ -2528,6 +2807,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/math-solver",
+    logo: "📚",
   },
   {
     id: "gpt-0281",
@@ -2537,6 +2817,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/language-teacher",
+    logo: "📚",
   },
   {
     id: "gpt-0282",
@@ -2546,6 +2827,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/prompt-perfect",
+    logo: "⚡",
   },
   {
     id: "gpt-0283",
@@ -2555,6 +2837,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/image-generator",
+    logo: "🎨",
   },
   {
     id: "gpt-0284",
@@ -2564,6 +2847,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/seo-writer",
+    logo: "📢",
   },
   {
     id: "gpt-0285",
@@ -2573,6 +2857,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/social-media-manager",
+    logo: "📢",
   },
   {
     id: "gpt-0286",
@@ -2582,6 +2867,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/resume-builder",
+    logo: "⚡",
   },
   {
     id: "gpt-0287",
@@ -2591,6 +2877,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/email-writer",
+    logo: "✍️",
   },
   {
     id: "gpt-0288",
@@ -2600,6 +2887,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/story-writer",
+    logo: "✍️",
   },
   {
     id: "gpt-0289",
@@ -2609,6 +2897,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/translator",
+    logo: "⚡",
   },
   {
     id: "gpt-0290",
@@ -2618,6 +2907,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/fitness-coach",
+    logo: "📚",
   },
   {
     id: "gpt-0291",
@@ -2627,6 +2917,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/nutrition-expert",
+    logo: "📚",
   },
   {
     id: "gpt-0292",
@@ -2636,6 +2927,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/travel-planner",
+    logo: "⚡",
   },
   {
     id: "gpt-0293",
@@ -2645,6 +2937,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/legal-advisor",
+    logo: "⚡",
   },
   {
     id: "gpt-0294",
@@ -2654,6 +2947,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/financial-advisor",
+    logo: "⚡",
   },
   {
     id: "gpt-0295",
@@ -2663,6 +2957,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/career-coach",
+    logo: "📚",
   },
   {
     id: "gpt-0296",
@@ -2672,6 +2967,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/interview-prep",
+    logo: "📚",
   },
   {
     id: "gpt-0297",
@@ -2681,6 +2977,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/debate-partner",
+    logo: "📚",
   },
   {
     id: "gpt-0298",
@@ -2690,6 +2987,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/philosophy-tutor",
+    logo: "📚",
   },
   {
     id: "gpt-0299",
@@ -2699,6 +2997,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/history-expert",
+    logo: "📚",
   },
   {
     id: "gpt-0300",
@@ -2708,6 +3007,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/science-tutor",
+    logo: "📚",
   },
   {
     id: "gpt-0301",
@@ -2717,6 +3017,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/chemistry-helper",
+    logo: "📚",
   },
   {
     id: "gpt-0302",
@@ -2726,6 +3027,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/physics-tutor",
+    logo: "📚",
   },
   {
     id: "gpt-0303",
@@ -2735,6 +3037,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/biology-expert",
+    logo: "📚",
   },
   {
     id: "gpt-0304",
@@ -2744,6 +3047,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/literature-analyst",
+    logo: "📚",
   },
   {
     id: "gpt-0305",
@@ -2753,6 +3057,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/poetry-writer",
+    logo: "✍️",
   },
   {
     id: "gpt-0306",
@@ -2762,6 +3067,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/songwriter",
+    logo: "🎵",
   },
   {
     id: "gpt-0307",
@@ -2771,6 +3077,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/music-theory",
+    logo: "📚",
   },
   {
     id: "gpt-0308",
@@ -2780,6 +3087,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/art-critic",
+    logo: "🎭",
   },
   {
     id: "gpt-0309",
@@ -2789,6 +3097,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/game-designer",
+    logo: "🎭",
   },
   {
     id: "gpt-0310",
@@ -2798,6 +3107,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ux-designer",
+    logo: "🎭",
   },
   {
     id: "gpt-0311",
@@ -2807,6 +3117,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ui-designer",
+    logo: "🎭",
   },
   {
     id: "gpt-0312",
@@ -2816,6 +3127,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/brand-strategist",
+    logo: "📢",
   },
   {
     id: "gpt-0313",
@@ -2825,6 +3137,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/content-strategist",
+    logo: "📢",
   },
   {
     id: "gpt-0314",
@@ -2834,6 +3147,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/growth-hacker",
+    logo: "📢",
   },
   {
     id: "gpt-0315",
@@ -2843,6 +3157,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/email-marketer",
+    logo: "📢",
   },
   {
     id: "gpt-0316",
@@ -2852,6 +3167,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ppc-specialist",
+    logo: "📢",
   },
   {
     id: "gpt-0317",
@@ -2861,6 +3177,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/social-media-strategist",
+    logo: "📢",
   },
   {
     id: "gpt-0318",
@@ -2870,6 +3187,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/influencer-marketing",
+    logo: "📢",
   },
   {
     id: "gpt-0319",
@@ -2879,6 +3197,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/pr-specialist",
+    logo: "📢",
   },
   {
     id: "gpt-0320",
@@ -2888,6 +3207,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/event-planner",
+    logo: "⚡",
   },
   {
     id: "gpt-0321",
@@ -2897,6 +3217,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/wedding-planner",
+    logo: "⚡",
   },
   {
     id: "gpt-0322",
@@ -2906,6 +3227,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/interior-designer",
+    logo: "🎭",
   },
   {
     id: "gpt-0323",
@@ -2915,6 +3237,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/fashion-stylist",
+    logo: "🎭",
   },
   {
     id: "gpt-0324",
@@ -2924,6 +3247,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/makeup-artist",
+    logo: "🎭",
   },
   {
     id: "gpt-0325",
@@ -2933,6 +3257,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/hair-stylist",
+    logo: "🎭",
   },
   {
     id: "gpt-0326",
@@ -2942,6 +3267,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/gardening-expert",
+    logo: "⚡",
   },
   {
     id: "gpt-0327",
@@ -2951,6 +3277,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/pet-care-advisor",
+    logo: "⚡",
   },
   {
     id: "gpt-0328",
@@ -2960,6 +3287,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/parenting-coach",
+    logo: "📚",
   },
   {
     id: "gpt-0329",
@@ -2969,6 +3297,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/relationship-counselor",
+    logo: "⚡",
   },
   {
     id: "gpt-0330",
@@ -2978,6 +3307,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/mental-health-support",
+    logo: "📚",
   },
   {
     id: "gpt-0331",
@@ -2987,6 +3317,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/meditation-guide",
+    logo: "📚",
   },
   {
     id: "gpt-0332",
@@ -2996,6 +3327,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/yoga-instructor",
+    logo: "📚",
   },
   {
     id: "gpt-0333",
@@ -3005,6 +3337,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/recipe-creator",
+    logo: "⚡",
   },
   {
     id: "gpt-0334",
@@ -3014,6 +3347,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/meal-planner",
+    logo: "⚡",
   },
   {
     id: "gpt-0335",
@@ -3023,6 +3357,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/wine-sommelier",
+    logo: "⚡",
   },
   {
     id: "gpt-0336",
@@ -3032,6 +3367,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/coffee-expert",
+    logo: "⚡",
   },
   {
     id: "gpt-0337",
@@ -3041,6 +3377,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/cocktail-mixer",
+    logo: "⚡",
   },
   {
     id: "gpt-0338",
@@ -3050,6 +3387,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/home-repair",
+    logo: "⚡",
   },
   {
     id: "gpt-0339",
@@ -3059,6 +3397,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/car-maintenance",
+    logo: "⚡",
   },
   {
     id: "gpt-0340",
@@ -3068,6 +3407,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/tech-support",
+    logo: "⚡",
   },
   {
     id: "gpt-0341",
@@ -3077,6 +3417,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/cybersecurity-expert",
+    logo: "💻",
   },
   {
     id: "gpt-0342",
@@ -3086,6 +3427,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/blockchain-expert",
+    logo: "💻",
   },
   {
     id: "gpt-0343",
@@ -3095,6 +3437,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ai-ethics",
+    logo: "🔬",
   },
   {
     id: "gpt-0344",
@@ -3104,6 +3447,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/climate-change",
+    logo: "🔬",
   },
   {
     id: "gpt-0345",
@@ -3113,6 +3457,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/space-exploration",
+    logo: "🔬",
   },
   {
     id: "gpt-0346",
@@ -3122,6 +3467,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/quantum-computing",
+    logo: "🔬",
   },
   {
     id: "gpt-0347",
@@ -3131,6 +3477,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/biotech-expert",
+    logo: "🔬",
   },
   {
     id: "gpt-0348",
@@ -3140,6 +3487,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/neuroscience",
+    logo: "🔬",
   },
   {
     id: "gpt-0349",
@@ -3149,6 +3497,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/economics-tutor",
+    logo: "📚",
   },
   {
     id: "gpt-0350",
@@ -3158,6 +3507,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/political-science",
+    logo: "📚",
   },
   {
     id: "gpt-0351",
@@ -3167,6 +3517,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/sociology-expert",
+    logo: "📚",
   },
   {
     id: "gpt-0352",
@@ -3176,6 +3527,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/psychology-tutor",
+    logo: "📚",
   },
   {
     id: "gpt-0353",
@@ -3185,6 +3537,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/anthropology",
+    logo: "📚",
   },
   {
     id: "gpt-0354",
@@ -3194,6 +3547,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/archaeology",
+    logo: "📚",
   },
   {
     id: "gpt-0355",
@@ -3203,6 +3557,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/linguistics",
+    logo: "📚",
   },
   {
     id: "gpt-0356",
@@ -3212,6 +3567,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/geography-expert",
+    logo: "📚",
   },
   {
     id: "gpt-0357",
@@ -3221,6 +3577,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/environmental-science",
+    logo: "📚",
   },
   {
     id: "gpt-0358",
@@ -3230,6 +3587,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/urban-planning",
+    logo: "🔬",
   },
   {
     id: "gpt-0359",
@@ -3239,6 +3597,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/architecture",
+    logo: "🎭",
   },
   {
     id: "gpt-0360",
@@ -3248,6 +3607,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/engineering-tutor",
+    logo: "📚",
   },
   {
     id: "gpt-0361",
@@ -3257,6 +3617,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/manufacturing",
+    logo: "⚡",
   },
   {
     id: "gpt-0362",
@@ -3266,6 +3627,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/supply-chain",
+    logo: "⚡",
   },
   {
     id: "gpt-0363",
@@ -3275,6 +3637,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/quality-assurance",
+    logo: "💻",
   },
   {
     id: "gpt-0364",
@@ -3284,6 +3647,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/devops-expert",
+    logo: "💻",
   },
   {
     id: "gpt-0365",
@@ -3293,6 +3657,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/cloud-architecture",
+    logo: "💻",
   },
   {
     id: "gpt-0366",
@@ -3302,6 +3667,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/database-design",
+    logo: "💻",
   },
   {
     id: "gpt-0367",
@@ -3311,6 +3677,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/api-design",
+    logo: "💻",
   },
   {
     id: "gpt-0368",
@@ -3320,6 +3687,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/mobile-dev",
+    logo: "💻",
   },
   {
     id: "gpt-0369",
@@ -3329,6 +3697,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/web-dev",
+    logo: "💻",
   },
   {
     id: "gpt-0370",
@@ -3338,6 +3707,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/frontend-dev",
+    logo: "💻",
   },
   {
     id: "gpt-0371",
@@ -3347,6 +3717,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/backend-dev",
+    logo: "💻",
   },
   {
     id: "gpt-0372",
@@ -3356,6 +3727,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/full-stack-dev",
+    logo: "💻",
   },
   {
     id: "gpt-0373",
@@ -3365,6 +3737,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/game-dev",
+    logo: "💻",
   },
   {
     id: "gpt-0374",
@@ -3374,6 +3747,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ar/vr-dev",
+    logo: "💻",
   },
   {
     id: "gpt-0375",
@@ -3383,6 +3757,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/machine-learning",
+    logo: "💻",
   },
   {
     id: "gpt-0376",
@@ -3392,6 +3767,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/deep-learning",
+    logo: "💻",
   },
   {
     id: "gpt-0377",
@@ -3401,6 +3777,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/natural-language-processing",
+    logo: "💻",
   },
   {
     id: "gpt-0378",
@@ -3410,6 +3787,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/computer-vision",
+    logo: "💻",
   },
   {
     id: "gpt-0379",
@@ -3419,6 +3797,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/robotics",
+    logo: "💻",
   },
   {
     id: "gpt-0380",
@@ -3428,6 +3807,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/iot-expert",
+    logo: "💻",
   },
   {
     id: "gpt-0381",
@@ -3437,6 +3817,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/3d-modeling",
+    logo: "🎭",
   },
   {
     id: "gpt-0382",
@@ -3446,6 +3827,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/animation",
+    logo: "🎭",
   },
   {
     id: "gpt-0383",
@@ -3455,6 +3837,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/video-editing",
+    logo: "🎬",
   },
   {
     id: "gpt-0384",
@@ -3464,6 +3847,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/sound-design",
+    logo: "🎵",
   },
   {
     id: "gpt-0385",
@@ -3473,6 +3857,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/voice-acting",
+    logo: "🎵",
   },
   {
     id: "gpt-0386",
@@ -3482,6 +3867,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/podcast-producer",
+    logo: "🎵",
   },
   {
     id: "gpt-0387",
@@ -3491,6 +3877,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/streaming-setup",
+    logo: "🎬",
   },
   {
     id: "gpt-0388",
@@ -3500,6 +3887,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/youtube-strategy",
+    logo: "📢",
   },
   {
     id: "gpt-0389",
@@ -3509,6 +3897,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/tiktok-strategy",
+    logo: "📢",
   },
   {
     id: "gpt-0390",
@@ -3518,6 +3907,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/instagram-growth",
+    logo: "📢",
   },
   {
     id: "gpt-0391",
@@ -3527,6 +3917,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/twitter-strategy",
+    logo: "📢",
   },
   {
     id: "gpt-0392",
@@ -3536,6 +3927,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/linkedin-strategy",
+    logo: "📢",
   },
   {
     id: "gpt-0393",
@@ -3545,6 +3937,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/facebook-ads",
+    logo: "📢",
   },
   {
     id: "gpt-0394",
@@ -3554,6 +3947,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/google-ads",
+    logo: "📢",
   },
   {
     id: "gpt-0395",
@@ -3563,6 +3957,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/amazon-fba",
+    logo: "⚡",
   },
   {
     id: "gpt-0396",
@@ -3572,6 +3967,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/shopify-expert",
+    logo: "⚡",
   },
   {
     id: "gpt-0397",
@@ -3581,6 +3977,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/e-commerce",
+    logo: "⚡",
   },
   {
     id: "gpt-0398",
@@ -3590,6 +3987,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/dropshipping",
+    logo: "⚡",
   },
   {
     id: "gpt-0399",
@@ -3599,6 +3997,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/affiliate-marketing",
+    logo: "📢",
   },
   {
     id: "gpt-0400",
@@ -3608,6 +4007,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/freelancing",
+    logo: "⚡",
   },
   {
     id: "gpt-0401",
@@ -3617,6 +4017,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/remote-work",
+    logo: "⚡",
   },
   {
     id: "gpt-0402",
@@ -3626,6 +4027,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/time-management",
+    logo: "⚡",
   },
   {
     id: "gpt-0403",
@@ -3635,6 +4037,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/goal-setting",
+    logo: "⚡",
   },
   {
     id: "gpt-0404",
@@ -3644,6 +4047,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/habit-formation",
+    logo: "⚡",
   },
   {
     id: "gpt-0405",
@@ -3653,6 +4057,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/mindset-coach",
+    logo: "📚",
   },
   {
     id: "gpt-0406",
@@ -3662,6 +4067,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/public-speaking",
+    logo: "📚",
   },
   {
     id: "gpt-0407",
@@ -3671,6 +4077,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/negotiation",
+    logo: "⚡",
   },
   {
     id: "gpt-0408",
@@ -3680,6 +4087,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/leadership",
+    logo: "⚡",
   },
   {
     id: "gpt-0409",
@@ -3689,6 +4097,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/team-building",
+    logo: "⚡",
   },
   {
     id: "gpt-0410",
@@ -3698,6 +4107,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/conflict-resolution",
+    logo: "⚡",
   },
   {
     id: "gpt-0411",
@@ -3707,6 +4117,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/decision-making",
+    logo: "⚡",
   },
   {
     id: "gpt-0412",
@@ -3716,6 +4127,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/critical-thinking",
+    logo: "📚",
   },
   {
     id: "gpt-0413",
@@ -3725,6 +4137,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/creative-thinking",
+    logo: "📚",
   },
   {
     id: "gpt-0414",
@@ -3734,6 +4147,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/memory-techniques",
+    logo: "📚",
   },
   {
     id: "gpt-0415",
@@ -3743,6 +4157,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/speed-reading",
+    logo: "📚",
   },
   {
     id: "gpt-0416",
@@ -3752,6 +4167,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/note-taking",
+    logo: "📚",
   },
   {
     id: "gpt-0417",
@@ -3761,6 +4177,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/study-skills",
+    logo: "📚",
   },
   {
     id: "gpt-0418",
@@ -3770,6 +4187,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/test-prep",
+    logo: "📚",
   },
   {
     id: "gpt-0419",
@@ -3779,6 +4197,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/college-admissions",
+    logo: "📚",
   },
   {
     id: "gpt-0420",
@@ -3788,6 +4207,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/scholarship-finder",
+    logo: "📚",
   },
   {
     id: "gpt-0421",
@@ -3797,6 +4217,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/grant-writing",
+    logo: "✍️",
   },
   {
     id: "gpt-0422",
@@ -3806,6 +4227,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/technical-writing",
+    logo: "✍️",
   },
   {
     id: "gpt-0423",
@@ -3815,6 +4237,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/academic-writing",
+    logo: "✍️",
   },
   {
     id: "gpt-0424",
@@ -3824,6 +4247,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/business-writing",
+    logo: "✍️",
   },
   {
     id: "gpt-0425",
@@ -3833,6 +4257,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/copywriting",
+    logo: "✍️",
   },
   {
     id: "gpt-0426",
@@ -3842,6 +4267,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/content-writing",
+    logo: "✍️",
   },
   {
     id: "gpt-0427",
@@ -3851,6 +4277,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/ghostwriting",
+    logo: "✍️",
   },
   {
     id: "gpt-0428",
@@ -3860,6 +4287,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/editing",
+    logo: "✍️",
   },
   {
     id: "gpt-0429",
@@ -3869,6 +4297,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/publishing",
+    logo: "✍️",
   },
   {
     id: "gpt-0430",
@@ -3878,6 +4307,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://chat.openai.com/g/book-marketing",
+    logo: "📢",
   },
   {
     id: "gem-0431",
@@ -3887,6 +4317,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/learning-coach",
+    logo: "📚",
   },
   {
     id: "gem-0432",
@@ -3896,6 +4327,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/brainstormer",
+    logo: "⚡",
   },
   {
     id: "gem-0433",
@@ -3905,6 +4337,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/career-guide",
+    logo: "⚡",
   },
   {
     id: "gem-0434",
@@ -3914,6 +4347,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/coding-partner",
+    logo: "💻",
   },
   {
     id: "gem-0435",
@@ -3923,6 +4357,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/writing-editor",
+    logo: "✍️",
   },
   {
     id: "gem-0436",
@@ -3932,6 +4367,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/research-assistant",
+    logo: "🔬",
   },
   {
     id: "gem-0437",
@@ -3941,6 +4377,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/data-analyzer",
+    logo: "📊",
   },
   {
     id: "gem-0438",
@@ -3950,6 +4387,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/marketing-strategist",
+    logo: "📢",
   },
   {
     id: "gem-0439",
@@ -3959,6 +4397,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/design-critic",
+    logo: "🎭",
   },
   {
     id: "gem-0440",
@@ -3968,6 +4407,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/travel-planner",
+    logo: "⚡",
   },
   {
     id: "gem-0441",
@@ -3977,6 +4417,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/fitness-trainer",
+    logo: "📚",
   },
   {
     id: "gem-0442",
@@ -3986,6 +4427,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/nutrition-advisor",
+    logo: "📚",
   },
   {
     id: "gem-0443",
@@ -3995,6 +4437,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/language-tutor",
+    logo: "📚",
   },
   {
     id: "gem-0444",
@@ -4004,6 +4447,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/math-tutor",
+    logo: "📚",
   },
   {
     id: "gem-0445",
@@ -4013,6 +4457,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/science-explainer",
+    logo: "📚",
   },
   {
     id: "gem-0446",
@@ -4022,6 +4467,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/history-teacher",
+    logo: "📚",
   },
   {
     id: "gem-0447",
@@ -4031,6 +4477,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/creative-writer",
+    logo: "✍️",
   },
   {
     id: "gem-0448",
@@ -4040,6 +4487,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/business-analyst",
+    logo: "⚡",
   },
   {
     id: "gem-0449",
@@ -4049,6 +4497,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/project-manager",
+    logo: "⚡",
   },
   {
     id: "gem-0450",
@@ -4058,6 +4507,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/email-assistant",
+    logo: "⚡",
   },
   {
     id: "gem-0451",
@@ -4067,6 +4517,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/meeting-prep",
+    logo: "⚡",
   },
   {
     id: "gem-0452",
@@ -4076,6 +4527,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/presentation-builder",
+    logo: "⚡",
   },
   {
     id: "gem-0453",
@@ -4085,6 +4537,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/social-media-helper",
+    logo: "📢",
   },
   {
     id: "gem-0454",
@@ -4094,6 +4547,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/seo-optimizer",
+    logo: "📢",
   },
   {
     id: "gem-0455",
@@ -4103,6 +4557,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/ad-copywriter",
+    logo: "📢",
   },
   {
     id: "gem-0456",
@@ -4112,6 +4567,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/brand-developer",
+    logo: "📢",
   },
   {
     id: "gem-0457",
@@ -4121,6 +4577,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/customer-service",
+    logo: "⚡",
   },
   {
     id: "gem-0458",
@@ -4130,6 +4587,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/sales-coach",
+    logo: "📢",
   },
   {
     id: "gem-0459",
@@ -4139,6 +4597,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/negotiation-expert",
+    logo: "⚡",
   },
   {
     id: "gem-0460",
@@ -4148,6 +4607,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/legal-helper",
+    logo: "⚡",
   },
   {
     id: "gem-0461",
@@ -4157,6 +4617,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/financial-planner",
+    logo: "⚡",
   },
   {
     id: "gem-0462",
@@ -4166,6 +4627,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/investment-advisor",
+    logo: "⚡",
   },
   {
     id: "gem-0463",
@@ -4175,6 +4637,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/tax-assistant",
+    logo: "⚡",
   },
   {
     id: "gem-0464",
@@ -4184,6 +4647,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/real-estate-guide",
+    logo: "⚡",
   },
   {
     id: "gem-0465",
@@ -4193,6 +4657,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/home-designer",
+    logo: "🎭",
   },
   {
     id: "gem-0466",
@@ -4202,6 +4667,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/recipe-developer",
+    logo: "⚡",
   },
   {
     id: "gem-0467",
@@ -4211,6 +4677,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/event-organizer",
+    logo: "⚡",
   },
   {
     id: "gem-0468",
@@ -4220,6 +4687,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/gift-finder",
+    logo: "⚡",
   },
   {
     id: "gem-0469",
@@ -4229,6 +4697,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/book-recommender",
+    logo: "📚",
   },
   {
     id: "gem-0470",
@@ -4238,6 +4707,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/movie-critic",
+    logo: "📚",
   },
   {
     id: "gem-0471",
@@ -4247,6 +4717,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/music-curator",
+    logo: "🎵",
   },
   {
     id: "gem-0472",
@@ -4256,6 +4727,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/game-guide",
+    logo: "📚",
   },
   {
     id: "gem-0473",
@@ -4265,6 +4737,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/pet-care-expert",
+    logo: "⚡",
   },
   {
     id: "gem-0474",
@@ -4274,6 +4747,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/gardening-guide",
+    logo: "⚡",
   },
   {
     id: "gem-0475",
@@ -4283,6 +4757,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/diy-helper",
+    logo: "⚡",
   },
   {
     id: "gem-0476",
@@ -4292,6 +4767,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/tech-troubleshooter",
+    logo: "⚡",
   },
   {
     id: "gem-0477",
@@ -4301,6 +4777,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/app-recommender",
+    logo: "⚡",
   },
   {
     id: "gem-0478",
@@ -4310,6 +4787,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/productivity-coach",
+    logo: "⚡",
   },
   {
     id: "gem-0479",
@@ -4319,6 +4797,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://gemini.google.com/gems/habit-builder",
+    logo: "⚡",
   },
   {
     id: "skill-0480",
@@ -4328,6 +4807,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/pdf-analyzer",
+    logo: "🔬",
   },
   {
     id: "skill-0481",
@@ -4337,6 +4817,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/code-reviewer",
+    logo: "💻",
   },
   {
     id: "skill-0482",
@@ -4346,6 +4827,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/data-processor",
+    logo: "📊",
   },
   {
     id: "skill-0483",
@@ -4355,6 +4837,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/content-summarizer",
+    logo: "✍️",
   },
   {
     id: "skill-0484",
@@ -4364,6 +4847,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/image-analyzer",
+    logo: "🎨",
   },
   {
     id: "skill-0485",
@@ -4373,6 +4857,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/web-scraper",
+    logo: "📊",
   },
   {
     id: "skill-0486",
@@ -4382,6 +4867,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/api-tester",
+    logo: "💻",
   },
   {
     id: "skill-0487",
@@ -4391,6 +4877,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/sql-generator",
+    logo: "📊",
   },
   {
     id: "skill-0488",
@@ -4400,6 +4887,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/regex-builder",
+    logo: "💻",
   },
   {
     id: "skill-0489",
@@ -4409,6 +4897,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/markdown-formatter",
+    logo: "✍️",
   },
   {
     id: "skill-0490",
@@ -4418,6 +4907,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/json-validator",
+    logo: "💻",
   },
   {
     id: "skill-0491",
@@ -4427,6 +4917,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/csv-processor",
+    logo: "📊",
   },
   {
     id: "skill-0492",
@@ -4436,6 +4927,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/text-analyzer",
+    logo: "🔬",
   },
   {
     id: "skill-0493",
@@ -4445,6 +4937,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/file-organizer",
+    logo: "⚡",
   },
   {
     id: "skill-0494",
@@ -4454,6 +4947,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/documentation-generator",
+    logo: "💻",
   },
   {
     id: "skill-0495",
@@ -4463,6 +4957,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/test-case-generator",
+    logo: "💻",
   },
   {
     id: "skill-0496",
@@ -4472,6 +4967,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/error-debugger",
+    logo: "💻",
   },
   {
     id: "skill-0497",
@@ -4481,6 +4977,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/performance-optimizer",
+    logo: "💻",
   },
   {
     id: "skill-0498",
@@ -4490,6 +4987,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/security-auditor",
+    logo: "💻",
   },
   {
     id: "skill-0499",
@@ -4499,6 +4997,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/dependency-manager",
+    logo: "💻",
   },
   {
     id: "skill-0500",
@@ -4508,6 +5007,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/git-helper",
+    logo: "💻",
   },
   {
     id: "skill-0501",
@@ -4517,6 +5017,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/docker-assistant",
+    logo: "💻",
   },
   {
     id: "skill-0502",
@@ -4526,6 +5027,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/kubernetes-guide",
+    logo: "💻",
   },
   {
     id: "skill-0503",
@@ -4535,6 +5037,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/ci/cd-builder",
+    logo: "💻",
   },
   {
     id: "skill-0504",
@@ -4544,6 +5047,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/log-analyzer",
+    logo: "📊",
   },
   {
     id: "skill-0505",
@@ -4553,6 +5057,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/metrics-dashboard",
+    logo: "📊",
   },
   {
     id: "skill-0506",
@@ -4562,6 +5067,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/report-generator",
+    logo: "⚡",
   },
   {
     id: "skill-0507",
@@ -4571,6 +5077,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/email-parser",
+    logo: "⚡",
   },
   {
     id: "skill-0508",
@@ -4580,6 +5087,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/calendar-manager",
+    logo: "⚡",
   },
   {
     id: "skill-0509",
@@ -4589,6 +5097,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/task-automator",
+    logo: "⚡",
   },
   {
     id: "skill-0510",
@@ -4598,6 +5107,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/workflow-builder",
+    logo: "⚡",
   },
   {
     id: "skill-0511",
@@ -4607,6 +5117,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/form-generator",
+    logo: "⚡",
   },
   {
     id: "skill-0512",
@@ -4616,6 +5127,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/survey-analyzer",
+    logo: "📊",
   },
   {
     id: "skill-0513",
@@ -4625,6 +5137,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/sentiment-analyzer",
+    logo: "🔬",
   },
   {
     id: "skill-0514",
@@ -4634,6 +5147,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/keyword-extractor",
+    logo: "🔬",
   },
   {
     id: "skill-0515",
@@ -4643,6 +5157,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/topic-modeler",
+    logo: "🔬",
   },
   {
     id: "skill-0516",
@@ -4652,6 +5167,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/citation-generator",
+    logo: "🔬",
   },
   {
     id: "skill-0517",
@@ -4661,6 +5177,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/bibliography-builder",
+    logo: "🔬",
   },
   {
     id: "skill-0518",
@@ -4670,6 +5187,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/plagiarism-checker",
+    logo: "🔬",
   },
   {
     id: "skill-0519",
@@ -4679,6 +5197,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/grammar-checker",
+    logo: "✍️",
   },
   {
     id: "skill-0520",
@@ -4688,6 +5207,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/readability-analyzer",
+    logo: "✍️",
   },
   {
     id: "skill-0521",
@@ -4697,6 +5217,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/translation-helper",
+    logo: "✍️",
   },
   {
     id: "skill-0522",
@@ -4706,6 +5227,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/transcription-tool",
+    logo: "🎵",
   },
   {
     id: "skill-0523",
@@ -4715,6 +5237,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/subtitle-generator",
+    logo: "🎬",
   },
   {
     id: "skill-0524",
@@ -4724,6 +5247,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/image-optimizer",
+    logo: "🎭",
   },
   {
     id: "skill-0525",
@@ -4733,6 +5257,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/color-palette-generator",
+    logo: "🎭",
   },
   {
     id: "skill-0526",
@@ -4742,6 +5267,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/font-matcher",
+    logo: "🎭",
   },
   {
     id: "skill-0527",
@@ -4751,6 +5277,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/layout-generator",
+    logo: "🎭",
   },
   {
     id: "skill-0528",
@@ -4760,6 +5287,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/wireframe-creator",
+    logo: "🎭",
   },
   {
     id: "skill-0529",
@@ -4769,6 +5297,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://claude.ai/skills/prototype-builder",
+    logo: "🎭",
   },
   {
     id: "tool-0530",
@@ -4778,6 +5307,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://photosonic.writesonic.com",
+    logo: "🎨",
   },
   {
     id: "tool-0531",
@@ -4787,6 +5317,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.craiyon.com",
+    logo: "🎨",
   },
   {
     id: "tool-0532",
@@ -4796,6 +5327,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.starryai.com",
+    logo: "🎨",
   },
   {
     id: "tool-0533",
@@ -4805,6 +5337,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://creator.nightcafe.studio",
+    logo: "🎨",
   },
   {
     id: "tool-0534",
@@ -4814,6 +5347,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://deepdreamgenerator.com",
+    logo: "🎨",
   },
   {
     id: "tool-0535",
@@ -4823,6 +5357,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.wombo.art",
+    logo: "🎨",
   },
   {
     id: "tool-0536",
@@ -4832,6 +5367,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.fotor.com",
+    logo: "🎨",
   },
   {
     id: "tool-0537",
@@ -4841,6 +5377,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://pixlr.com",
+    logo: "🎨",
   },
   {
     id: "tool-0538",
@@ -4850,6 +5387,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.photoleapapp.com",
+    logo: "🎨",
   },
   {
     id: "tool-0539",
@@ -4859,6 +5397,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://prisma-ai.com",
+    logo: "🎨",
   },
   {
     id: "tool-0540",
@@ -4868,6 +5407,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://simplified.com",
+    logo: "✍️",
   },
   {
     id: "tool-0541",
@@ -4877,6 +5417,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.peppertype.ai",
+    logo: "✍️",
   },
   {
     id: "tool-0542",
@@ -4886,6 +5427,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://copysmith.ai",
+    logo: "✍️",
   },
   {
     id: "tool-0543",
@@ -4895,6 +5437,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.hypotenuse.ai",
+    logo: "✍️",
   },
   {
     id: "tool-0544",
@@ -4904,6 +5447,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.articleforge.com",
+    logo: "✍️",
   },
   {
     id: "tool-0545",
@@ -4913,6 +5457,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://contentbot.ai",
+    logo: "✍️",
   },
   {
     id: "tool-0546",
@@ -4922,6 +5467,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://copymatic.ai",
+    logo: "✍️",
   },
   {
     id: "tool-0547",
@@ -4931,6 +5477,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.closerscopy.com",
+    logo: "✍️",
   },
   {
     id: "tool-0548",
@@ -4940,6 +5487,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://nichesss.com",
+    logo: "✍️",
   },
   {
     id: "tool-0549",
@@ -4949,6 +5497,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://kafkai.com",
+    logo: "✍️",
   },
   {
     id: "tool-0550",
@@ -4958,6 +5507,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://openai.com/blog/openai-codex",
+    logo: "💻",
   },
   {
     id: "tool-0551",
@@ -4967,6 +5517,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.kite.com",
+    logo: "💻",
   },
   {
     id: "tool-0552",
@@ -4976,6 +5527,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://huggingface.co/Salesforce/codet5-base",
+    logo: "💻",
   },
   {
     id: "tool-0553",
@@ -4985,6 +5537,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://github.com/VHellendoorn/Code-LMs",
+    logo: "💻",
   },
   {
     id: "tool-0554",
@@ -4994,6 +5547,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://visualstudio.microsoft.com/services/intellicode",
+    logo: "💻",
   },
   {
     id: "tool-0555",
@@ -5003,6 +5557,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.codiga.io",
+    logo: "💻",
   },
   {
     id: "tool-0556",
@@ -5012,6 +5567,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://snyk.io/product/snyk-code",
+    logo: "💻",
   },
   {
     id: "tool-0557",
@@ -5021,6 +5577,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.deepcode.ai",
+    logo: "💻",
   },
   {
     id: "tool-0558",
@@ -5030,6 +5587,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://mutable.ai",
+    logo: "💻",
   },
   {
     id: "tool-0559",
@@ -5039,6 +5597,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://stenography.dev",
+    logo: "💻",
   },
   {
     id: "tool-0560",
@@ -5048,6 +5607,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://elai.io",
+    logo: "🎬",
   },
   {
     id: "tool-0561",
@@ -5057,6 +5617,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://hourone.ai",
+    logo: "🎬",
   },
   {
     id: "tool-0562",
@@ -5066,6 +5627,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.colossyan.com",
+    logo: "🎬",
   },
   {
     id: "tool-0563",
@@ -5075,6 +5637,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.rephrase.ai",
+    logo: "🎬",
   },
   {
     id: "tool-0564",
@@ -5084,6 +5647,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.movio.la",
+    logo: "🎬",
   },
   {
     id: "tool-0565",
@@ -5093,6 +5657,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.deepbrain.io",
+    logo: "🎬",
   },
   {
     id: "tool-0566",
@@ -5102,6 +5667,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://shuffll.com",
+    logo: "🎬",
   },
   {
     id: "tool-0567",
@@ -5111,6 +5677,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://waymark.com",
+    logo: "🎬",
   },
   {
     id: "tool-0568",
@@ -5120,6 +5687,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.rawshorts.com",
+    logo: "🎬",
   },
   {
     id: "tool-0569",
@@ -5129,6 +5697,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.animaker.com",
+    logo: "🎬",
   },
   {
     id: "tool-0570",
@@ -5138,6 +5707,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.descript.com",
+    logo: "🎵",
   },
   {
     id: "tool-0571",
@@ -5147,6 +5717,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://cleanvoice.ai",
+    logo: "🎵",
   },
   {
     id: "tool-0572",
@@ -5156,6 +5727,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://podcastle.ai",
+    logo: "🎵",
   },
   {
     id: "tool-0573",
@@ -5165,6 +5737,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://podcast.adobe.com",
+    logo: "🎵",
   },
   {
     id: "tool-0574",
@@ -5174,6 +5747,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://auphonic.com",
+    logo: "🎵",
   },
   {
     id: "tool-0575",
@@ -5183,6 +5757,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.lalal.ai",
+    logo: "🎵",
   },
   {
     id: "tool-0576",
@@ -5192,6 +5767,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.splitter.ai",
+    logo: "🎵",
   },
   {
     id: "tool-0577",
@@ -5201,6 +5777,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://moises.ai",
+    logo: "🎵",
   },
   {
     id: "tool-0578",
@@ -5210,6 +5787,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://endel.io",
+    logo: "🎵",
   },
   {
     id: "tool-0579",
@@ -5219,6 +5797,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.brain.fm",
+    logo: "🎵",
   },
   {
     id: "tool-0580",
@@ -5228,6 +5807,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://you.com",
+    logo: "🔬",
   },
   {
     id: "tool-0581",
@@ -5237,6 +5817,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://metaphor.systems",
+    logo: "🔬",
   },
   {
     id: "tool-0582",
@@ -5246,6 +5827,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.phind.com",
+    logo: "🔬",
   },
   {
     id: "tool-0583",
@@ -5255,6 +5837,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://andisearch.com",
+    logo: "🔬",
   },
   {
     id: "tool-0584",
@@ -5264,6 +5847,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://komo.ai",
+    logo: "🔬",
   },
   {
     id: "tool-0585",
@@ -5273,6 +5857,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://neeva.com",
+    logo: "🔬",
   },
   {
     id: "tool-0586",
@@ -5282,6 +5867,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://search.brave.com",
+    logo: "🔬",
   },
   {
     id: "tool-0587",
@@ -5291,6 +5877,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://yep.com",
+    logo: "🔬",
   },
   {
     id: "tool-0588",
@@ -5300,6 +5887,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://kagi.com",
+    logo: "🔬",
   },
   {
     id: "tool-0589",
@@ -5309,6 +5897,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://waldo.fyi",
+    logo: "🔬",
   },
   {
     id: "tool-0590",
@@ -5318,6 +5907,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.taskade.com",
+    logo: "⚡",
   },
   {
     id: "tool-0591",
@@ -5327,6 +5917,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://trevorai.com",
+    logo: "⚡",
   },
   {
     id: "tool-0592",
@@ -5336,6 +5927,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.sunsama.com",
+    logo: "⚡",
   },
   {
     id: "tool-0593",
@@ -5345,6 +5937,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://akiflow.com",
+    logo: "⚡",
   },
   {
     id: "tool-0594",
@@ -5354,6 +5947,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://amie.so",
+    logo: "⚡",
   },
   {
     id: "tool-0595",
@@ -5363,6 +5957,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.vimcal.com",
+    logo: "⚡",
   },
   {
     id: "tool-0596",
@@ -5372,6 +5967,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://cron.com",
+    logo: "⚡",
   },
   {
     id: "tool-0597",
@@ -5381,6 +5977,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.getmagical.com",
+    logo: "⚡",
   },
   {
     id: "tool-0598",
@@ -5390,6 +5987,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://textexpander.com",
+    logo: "⚡",
   },
   {
     id: "tool-0599",
@@ -5399,6 +5997,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.raycast.com",
+    logo: "⚡",
   },
   {
     id: "tool-0600",
@@ -5408,6 +6007,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.autodraw.com",
+    logo: "🎭",
   },
   {
     id: "tool-0601",
@@ -5417,6 +6017,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.designify.com",
+    logo: "🎭",
   },
   {
     id: "tool-0602",
@@ -5426,6 +6027,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://designs.ai",
+    logo: "🎭",
   },
   {
     id: "tool-0603",
@@ -5435,6 +6037,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://simplified.com",
+    logo: "🎭",
   },
   {
     id: "tool-0604",
@@ -5444,6 +6047,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.visme.co",
+    logo: "🎭",
   },
   {
     id: "tool-0605",
@@ -5453,6 +6057,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://piktochart.com",
+    logo: "🎭",
   },
   {
     id: "tool-0606",
@@ -5462,6 +6067,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://snappa.com",
+    logo: "🎭",
   },
   {
     id: "tool-0607",
@@ -5471,6 +6077,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://getstencil.com",
+    logo: "🎭",
   },
   {
     id: "tool-0608",
@@ -5480,6 +6087,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://crello.com",
+    logo: "🎭",
   },
   {
     id: "tool-0609",
@@ -5489,6 +6097,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://create.vista.com",
+    logo: "🎭",
   },
   {
     id: "tool-0610",
@@ -5498,6 +6107,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://hex.tech",
+    logo: "📊",
   },
   {
     id: "tool-0611",
@@ -5507,6 +6117,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://deepnote.com",
+    logo: "📊",
   },
   {
     id: "tool-0612",
@@ -5516,6 +6127,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://observablehq.com",
+    logo: "📊",
   },
   {
     id: "tool-0613",
@@ -5525,6 +6137,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://mode.com",
+    logo: "📊",
   },
   {
     id: "tool-0614",
@@ -5534,6 +6147,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.sigmacomputing.com",
+    logo: "📊",
   },
   {
     id: "tool-0615",
@@ -5543,6 +6157,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://omni.co",
+    logo: "📊",
   },
   {
     id: "tool-0616",
@@ -5552,6 +6167,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.looker.com",
+    logo: "📊",
   },
   {
     id: "tool-0617",
@@ -5561,6 +6177,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.metabase.com",
+    logo: "📊",
   },
   {
     id: "tool-0618",
@@ -5570,6 +6187,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://redash.io",
+    logo: "📊",
   },
   {
     id: "tool-0619",
@@ -5579,6 +6197,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://superset.apache.org",
+    logo: "📊",
   },
   {
     id: "tool-0620",
@@ -5588,6 +6207,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.brandwatch.com",
+    logo: "📢",
   },
   {
     id: "tool-0621",
@@ -5597,6 +6217,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://sproutsocial.com",
+    logo: "📢",
   },
   {
     id: "tool-0622",
@@ -5606,6 +6227,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.hootsuite.com",
+    logo: "📢",
   },
   {
     id: "tool-0623",
@@ -5615,6 +6237,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://buffer.com",
+    logo: "📢",
   },
   {
     id: "tool-0624",
@@ -5624,6 +6247,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://later.com",
+    logo: "📢",
   },
   {
     id: "tool-0625",
@@ -5633,6 +6257,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.tailwindapp.com",
+    logo: "📢",
   },
   {
     id: "tool-0626",
@@ -5642,6 +6267,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.planoly.com",
+    logo: "📢",
   },
   {
     id: "tool-0627",
@@ -5651,6 +6277,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.loomly.com",
+    logo: "📢",
   },
   {
     id: "tool-0628",
@@ -5660,6 +6287,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.sendible.com",
+    logo: "📢",
   },
   {
     id: "tool-0629",
@@ -5669,6 +6297,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.agorapulse.com",
+    logo: "📢",
   },
   {
     id: "tool-0630",
@@ -5678,6 +6307,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://knowji.com",
+    logo: "📚",
   },
   {
     id: "tool-0631",
@@ -5687,6 +6317,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://quizlet.com",
+    logo: "📚",
   },
   {
     id: "tool-0632",
@@ -5696,6 +6327,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://apps.ankiweb.net",
+    logo: "📚",
   },
   {
     id: "tool-0633",
@@ -5705,6 +6337,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.memrise.com",
+    logo: "📚",
   },
   {
     id: "tool-0634",
@@ -5714,6 +6347,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.babbel.com",
+    logo: "📚",
   },
   {
     id: "tool-0635",
@@ -5723,6 +6357,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.busuu.com",
+    logo: "📚",
   },
   {
     id: "tool-0636",
@@ -5732,6 +6367,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.lingoda.com",
+    logo: "📚",
   },
   {
     id: "tool-0637",
@@ -5741,6 +6377,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.italki.com",
+    logo: "📚",
   },
   {
     id: "tool-0638",
@@ -5750,6 +6387,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://preply.com",
+    logo: "📚",
   },
   {
     id: "tool-0639",
@@ -5759,6 +6397,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://www.cambly.com",
+    logo: "📚",
   },
   {
     id: "tool-0640",
@@ -5768,6 +6407,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-640",
+    logo: "🎨",
   },
   {
     id: "tool-0641",
@@ -5777,6 +6417,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-641",
+    logo: "✍️",
   },
   {
     id: "tool-0642",
@@ -5786,6 +6427,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-642",
+    logo: "💻",
   },
   {
     id: "tool-0643",
@@ -5795,6 +6437,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-643",
+    logo: "🎬",
   },
   {
     id: "tool-0644",
@@ -5804,6 +6447,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-644",
+    logo: "🎵",
   },
   {
     id: "tool-0645",
@@ -5813,6 +6457,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-645",
+    logo: "🔬",
   },
   {
     id: "tool-0646",
@@ -5822,6 +6467,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-646",
+    logo: "⚡",
   },
   {
     id: "tool-0647",
@@ -5831,6 +6477,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-647",
+    logo: "🎭",
   },
   {
     id: "tool-0648",
@@ -5840,6 +6487,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-648",
+    logo: "📊",
   },
   {
     id: "tool-0649",
@@ -5849,6 +6497,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-649",
+    logo: "📢",
   },
   {
     id: "tool-0650",
@@ -5858,6 +6507,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-650",
+    logo: "📚",
   },
   {
     id: "tool-0651",
@@ -5867,6 +6517,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-651",
+    logo: "🎨",
   },
   {
     id: "tool-0652",
@@ -5876,6 +6527,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-652",
+    logo: "✍️",
   },
   {
     id: "tool-0653",
@@ -5885,6 +6537,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-653",
+    logo: "💻",
   },
   {
     id: "tool-0654",
@@ -5894,6 +6547,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-654",
+    logo: "🎬",
   },
   {
     id: "tool-0655",
@@ -5903,6 +6557,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-655",
+    logo: "🎵",
   },
   {
     id: "tool-0656",
@@ -5912,6 +6567,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-656",
+    logo: "🔬",
   },
   {
     id: "tool-0657",
@@ -5921,6 +6577,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-657",
+    logo: "⚡",
   },
   {
     id: "tool-0658",
@@ -5930,6 +6587,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-658",
+    logo: "🎭",
   },
   {
     id: "tool-0659",
@@ -5939,6 +6597,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-659",
+    logo: "📊",
   },
   {
     id: "tool-0660",
@@ -5948,6 +6607,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-660",
+    logo: "📢",
   },
   {
     id: "tool-0661",
@@ -5957,6 +6617,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-661",
+    logo: "📚",
   },
   {
     id: "tool-0662",
@@ -5966,6 +6627,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-662",
+    logo: "🎨",
   },
   {
     id: "tool-0663",
@@ -5975,6 +6637,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-663",
+    logo: "✍️",
   },
   {
     id: "tool-0664",
@@ -5984,6 +6647,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-664",
+    logo: "💻",
   },
   {
     id: "tool-0665",
@@ -5993,6 +6657,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-665",
+    logo: "🎬",
   },
   {
     id: "tool-0666",
@@ -6002,6 +6667,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-666",
+    logo: "🎵",
   },
   {
     id: "tool-0667",
@@ -6011,6 +6677,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-667",
+    logo: "🔬",
   },
   {
     id: "tool-0668",
@@ -6020,6 +6687,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-668",
+    logo: "⚡",
   },
   {
     id: "tool-0669",
@@ -6029,6 +6697,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-669",
+    logo: "🎭",
   },
   {
     id: "tool-0670",
@@ -6038,6 +6707,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-670",
+    logo: "📊",
   },
   {
     id: "tool-0671",
@@ -6047,6 +6717,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-671",
+    logo: "📢",
   },
   {
     id: "tool-0672",
@@ -6056,6 +6727,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-672",
+    logo: "📚",
   },
   {
     id: "tool-0673",
@@ -6065,6 +6737,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-673",
+    logo: "🎨",
   },
   {
     id: "tool-0674",
@@ -6074,6 +6747,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-674",
+    logo: "✍️",
   },
   {
     id: "tool-0675",
@@ -6083,6 +6757,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-675",
+    logo: "💻",
   },
   {
     id: "tool-0676",
@@ -6092,6 +6767,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-676",
+    logo: "🎬",
   },
   {
     id: "tool-0677",
@@ -6101,6 +6777,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-677",
+    logo: "🎵",
   },
   {
     id: "tool-0678",
@@ -6110,6 +6787,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-678",
+    logo: "🔬",
   },
   {
     id: "tool-0679",
@@ -6119,6 +6797,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-679",
+    logo: "⚡",
   },
   {
     id: "tool-0680",
@@ -6128,6 +6807,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-680",
+    logo: "🎭",
   },
   {
     id: "tool-0681",
@@ -6137,6 +6817,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-681",
+    logo: "📊",
   },
   {
     id: "tool-0682",
@@ -6146,6 +6827,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-682",
+    logo: "📢",
   },
   {
     id: "tool-0683",
@@ -6155,6 +6837,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-683",
+    logo: "📚",
   },
   {
     id: "tool-0684",
@@ -6164,6 +6847,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-684",
+    logo: "🎨",
   },
   {
     id: "tool-0685",
@@ -6173,6 +6857,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-685",
+    logo: "✍️",
   },
   {
     id: "tool-0686",
@@ -6182,6 +6867,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-686",
+    logo: "💻",
   },
   {
     id: "tool-0687",
@@ -6191,6 +6877,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-687",
+    logo: "🎬",
   },
   {
     id: "tool-0688",
@@ -6200,6 +6887,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-688",
+    logo: "🎵",
   },
   {
     id: "tool-0689",
@@ -6209,6 +6897,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-689",
+    logo: "🔬",
   },
   {
     id: "tool-0690",
@@ -6218,6 +6907,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-690",
+    logo: "⚡",
   },
   {
     id: "tool-0691",
@@ -6227,6 +6917,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-691",
+    logo: "🎭",
   },
   {
     id: "tool-0692",
@@ -6236,6 +6927,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-692",
+    logo: "📊",
   },
   {
     id: "tool-0693",
@@ -6245,6 +6937,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-693",
+    logo: "📢",
   },
   {
     id: "tool-0694",
@@ -6254,6 +6947,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-694",
+    logo: "📚",
   },
   {
     id: "tool-0695",
@@ -6263,6 +6957,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-695",
+    logo: "🎨",
   },
   {
     id: "tool-0696",
@@ -6272,6 +6967,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-696",
+    logo: "✍️",
   },
   {
     id: "tool-0697",
@@ -6281,6 +6977,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-697",
+    logo: "💻",
   },
   {
     id: "tool-0698",
@@ -6290,6 +6987,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-698",
+    logo: "🎬",
   },
   {
     id: "tool-0699",
@@ -6299,6 +6997,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-699",
+    logo: "🎵",
   },
   {
     id: "tool-0700",
@@ -6308,6 +7007,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-700",
+    logo: "🔬",
   },
   {
     id: "tool-0701",
@@ -6317,6 +7017,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-701",
+    logo: "⚡",
   },
   {
     id: "tool-0702",
@@ -6326,6 +7027,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-702",
+    logo: "🎭",
   },
   {
     id: "tool-0703",
@@ -6335,6 +7037,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-703",
+    logo: "📊",
   },
   {
     id: "tool-0704",
@@ -6344,6 +7047,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-704",
+    logo: "📢",
   },
   {
     id: "tool-0705",
@@ -6353,6 +7057,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-705",
+    logo: "📚",
   },
   {
     id: "tool-0706",
@@ -6362,6 +7067,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-706",
+    logo: "🎨",
   },
   {
     id: "tool-0707",
@@ -6371,6 +7077,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-707",
+    logo: "✍️",
   },
   {
     id: "tool-0708",
@@ -6380,6 +7087,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-708",
+    logo: "💻",
   },
   {
     id: "tool-0709",
@@ -6389,6 +7097,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-709",
+    logo: "🎬",
   },
   {
     id: "tool-0710",
@@ -6398,6 +7107,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-710",
+    logo: "🎵",
   },
   {
     id: "tool-0711",
@@ -6407,6 +7117,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-711",
+    logo: "🔬",
   },
   {
     id: "tool-0712",
@@ -6416,6 +7127,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-712",
+    logo: "⚡",
   },
   {
     id: "tool-0713",
@@ -6425,6 +7137,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-713",
+    logo: "🎭",
   },
   {
     id: "tool-0714",
@@ -6434,6 +7147,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-714",
+    logo: "📊",
   },
   {
     id: "tool-0715",
@@ -6443,6 +7157,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-715",
+    logo: "📢",
   },
   {
     id: "tool-0716",
@@ -6452,6 +7167,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-716",
+    logo: "📚",
   },
   {
     id: "tool-0717",
@@ -6461,6 +7177,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-717",
+    logo: "🎨",
   },
   {
     id: "tool-0718",
@@ -6470,6 +7187,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-718",
+    logo: "✍️",
   },
   {
     id: "tool-0719",
@@ -6479,6 +7197,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-719",
+    logo: "💻",
   },
   {
     id: "tool-0720",
@@ -6488,6 +7207,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-720",
+    logo: "🎬",
   },
   {
     id: "tool-0721",
@@ -6497,6 +7217,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-721",
+    logo: "🎵",
   },
   {
     id: "tool-0722",
@@ -6506,6 +7227,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-722",
+    logo: "🔬",
   },
   {
     id: "tool-0723",
@@ -6515,6 +7237,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-723",
+    logo: "⚡",
   },
   {
     id: "tool-0724",
@@ -6524,6 +7247,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-724",
+    logo: "🎭",
   },
   {
     id: "tool-0725",
@@ -6533,6 +7257,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-725",
+    logo: "📊",
   },
   {
     id: "tool-0726",
@@ -6542,6 +7267,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-726",
+    logo: "📢",
   },
   {
     id: "tool-0727",
@@ -6551,6 +7277,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-727",
+    logo: "📚",
   },
   {
     id: "tool-0728",
@@ -6560,6 +7287,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-728",
+    logo: "🎨",
   },
   {
     id: "tool-0729",
@@ -6569,6 +7297,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-729",
+    logo: "✍️",
   },
   {
     id: "tool-0730",
@@ -6578,6 +7307,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-730",
+    logo: "💻",
   },
   {
     id: "tool-0731",
@@ -6587,6 +7317,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-731",
+    logo: "🎬",
   },
   {
     id: "tool-0732",
@@ -6596,6 +7327,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-732",
+    logo: "🎵",
   },
   {
     id: "tool-0733",
@@ -6605,6 +7337,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-733",
+    logo: "🔬",
   },
   {
     id: "tool-0734",
@@ -6614,6 +7347,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-734",
+    logo: "⚡",
   },
   {
     id: "tool-0735",
@@ -6623,6 +7357,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-735",
+    logo: "🎭",
   },
   {
     id: "tool-0736",
@@ -6632,6 +7367,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-736",
+    logo: "📊",
   },
   {
     id: "tool-0737",
@@ -6641,6 +7377,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-737",
+    logo: "📢",
   },
   {
     id: "tool-0738",
@@ -6650,6 +7387,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-738",
+    logo: "📚",
   },
   {
     id: "tool-0739",
@@ -6659,6 +7397,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-739",
+    logo: "🎨",
   },
   {
     id: "tool-0740",
@@ -6668,6 +7407,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-740",
+    logo: "✍️",
   },
   {
     id: "tool-0741",
@@ -6677,6 +7417,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-741",
+    logo: "💻",
   },
   {
     id: "tool-0742",
@@ -6686,6 +7427,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-742",
+    logo: "🎬",
   },
   {
     id: "tool-0743",
@@ -6695,6 +7437,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-743",
+    logo: "🎵",
   },
   {
     id: "tool-0744",
@@ -6704,6 +7447,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-744",
+    logo: "🔬",
   },
   {
     id: "tool-0745",
@@ -6713,6 +7457,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-745",
+    logo: "⚡",
   },
   {
     id: "tool-0746",
@@ -6722,6 +7467,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-746",
+    logo: "🎭",
   },
   {
     id: "tool-0747",
@@ -6731,6 +7477,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-747",
+    logo: "📊",
   },
   {
     id: "tool-0748",
@@ -6740,6 +7487,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-748",
+    logo: "📢",
   },
   {
     id: "tool-0749",
@@ -6749,6 +7497,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-749",
+    logo: "📚",
   },
   {
     id: "tool-0750",
@@ -6758,6 +7507,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-750",
+    logo: "🎨",
   },
   {
     id: "tool-0751",
@@ -6767,6 +7517,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-751",
+    logo: "✍️",
   },
   {
     id: "tool-0752",
@@ -6776,6 +7527,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-752",
+    logo: "💻",
   },
   {
     id: "tool-0753",
@@ -6785,6 +7537,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-753",
+    logo: "🎬",
   },
   {
     id: "tool-0754",
@@ -6794,6 +7547,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-754",
+    logo: "🎵",
   },
   {
     id: "tool-0755",
@@ -6803,6 +7557,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-755",
+    logo: "🔬",
   },
   {
     id: "tool-0756",
@@ -6812,6 +7567,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-756",
+    logo: "⚡",
   },
   {
     id: "tool-0757",
@@ -6821,6 +7577,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-757",
+    logo: "🎭",
   },
   {
     id: "tool-0758",
@@ -6830,6 +7587,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-758",
+    logo: "📊",
   },
   {
     id: "tool-0759",
@@ -6839,6 +7597,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-759",
+    logo: "📢",
   },
   {
     id: "tool-0760",
@@ -6848,6 +7607,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-760",
+    logo: "📚",
   },
   {
     id: "tool-0761",
@@ -6857,6 +7617,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-761",
+    logo: "🎨",
   },
   {
     id: "tool-0762",
@@ -6866,6 +7627,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-762",
+    logo: "✍️",
   },
   {
     id: "tool-0763",
@@ -6875,6 +7637,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-763",
+    logo: "💻",
   },
   {
     id: "tool-0764",
@@ -6884,6 +7647,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-764",
+    logo: "🎬",
   },
   {
     id: "tool-0765",
@@ -6893,6 +7657,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-765",
+    logo: "🎵",
   },
   {
     id: "tool-0766",
@@ -6902,6 +7667,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-766",
+    logo: "🔬",
   },
   {
     id: "tool-0767",
@@ -6911,6 +7677,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-767",
+    logo: "⚡",
   },
   {
     id: "tool-0768",
@@ -6920,6 +7687,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-768",
+    logo: "🎭",
   },
   {
     id: "tool-0769",
@@ -6929,6 +7697,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-769",
+    logo: "📊",
   },
   {
     id: "tool-0770",
@@ -6938,6 +7707,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-770",
+    logo: "📢",
   },
   {
     id: "tool-0771",
@@ -6947,6 +7717,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-771",
+    logo: "📚",
   },
   {
     id: "tool-0772",
@@ -6956,6 +7727,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-772",
+    logo: "🎨",
   },
   {
     id: "tool-0773",
@@ -6965,6 +7737,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-773",
+    logo: "✍️",
   },
   {
     id: "tool-0774",
@@ -6974,6 +7747,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-774",
+    logo: "💻",
   },
   {
     id: "tool-0775",
@@ -6983,6 +7757,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-775",
+    logo: "🎬",
   },
   {
     id: "tool-0776",
@@ -6992,6 +7767,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-776",
+    logo: "🎵",
   },
   {
     id: "tool-0777",
@@ -7001,6 +7777,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-777",
+    logo: "🔬",
   },
   {
     id: "tool-0778",
@@ -7010,6 +7787,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-778",
+    logo: "⚡",
   },
   {
     id: "tool-0779",
@@ -7019,6 +7797,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-779",
+    logo: "🎭",
   },
   {
     id: "tool-0780",
@@ -7028,6 +7807,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-780",
+    logo: "📊",
   },
   {
     id: "tool-0781",
@@ -7037,6 +7817,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-781",
+    logo: "📢",
   },
   {
     id: "tool-0782",
@@ -7046,6 +7827,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-782",
+    logo: "📚",
   },
   {
     id: "tool-0783",
@@ -7055,6 +7837,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-783",
+    logo: "🎨",
   },
   {
     id: "tool-0784",
@@ -7064,6 +7847,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-784",
+    logo: "✍️",
   },
   {
     id: "tool-0785",
@@ -7073,6 +7857,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-785",
+    logo: "💻",
   },
   {
     id: "tool-0786",
@@ -7082,6 +7867,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-786",
+    logo: "🎬",
   },
   {
     id: "tool-0787",
@@ -7091,6 +7877,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-787",
+    logo: "🎵",
   },
   {
     id: "tool-0788",
@@ -7100,6 +7887,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-788",
+    logo: "🔬",
   },
   {
     id: "tool-0789",
@@ -7109,6 +7897,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-789",
+    logo: "⚡",
   },
   {
     id: "tool-0790",
@@ -7118,6 +7907,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-790",
+    logo: "🎭",
   },
   {
     id: "tool-0791",
@@ -7127,6 +7917,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-791",
+    logo: "📊",
   },
   {
     id: "tool-0792",
@@ -7136,6 +7927,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-792",
+    logo: "📢",
   },
   {
     id: "tool-0793",
@@ -7145,6 +7937,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-793",
+    logo: "📚",
   },
   {
     id: "tool-0794",
@@ -7154,6 +7947,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-794",
+    logo: "🎨",
   },
   {
     id: "tool-0795",
@@ -7163,6 +7957,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-795",
+    logo: "✍️",
   },
   {
     id: "tool-0796",
@@ -7172,6 +7967,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-796",
+    logo: "💻",
   },
   {
     id: "tool-0797",
@@ -7181,6 +7977,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-797",
+    logo: "🎬",
   },
   {
     id: "tool-0798",
@@ -7190,6 +7987,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-798",
+    logo: "🎵",
   },
   {
     id: "tool-0799",
@@ -7199,6 +7997,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-799",
+    logo: "🔬",
   },
   {
     id: "tool-0800",
@@ -7208,6 +8007,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-800",
+    logo: "⚡",
   },
   {
     id: "tool-0801",
@@ -7217,6 +8017,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-801",
+    logo: "🎭",
   },
   {
     id: "tool-0802",
@@ -7226,6 +8027,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-802",
+    logo: "📊",
   },
   {
     id: "tool-0803",
@@ -7235,6 +8037,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-803",
+    logo: "📢",
   },
   {
     id: "tool-0804",
@@ -7244,6 +8047,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-804",
+    logo: "📚",
   },
   {
     id: "tool-0805",
@@ -7253,6 +8057,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-805",
+    logo: "🎨",
   },
   {
     id: "tool-0806",
@@ -7262,6 +8067,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-806",
+    logo: "✍️",
   },
   {
     id: "tool-0807",
@@ -7271,6 +8077,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-807",
+    logo: "💻",
   },
   {
     id: "tool-0808",
@@ -7280,6 +8087,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-808",
+    logo: "🎬",
   },
   {
     id: "tool-0809",
@@ -7289,6 +8097,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-809",
+    logo: "🎵",
   },
   {
     id: "tool-0810",
@@ -7298,6 +8107,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-810",
+    logo: "🔬",
   },
   {
     id: "tool-0811",
@@ -7307,6 +8117,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-811",
+    logo: "⚡",
   },
   {
     id: "tool-0812",
@@ -7316,6 +8127,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-812",
+    logo: "🎭",
   },
   {
     id: "tool-0813",
@@ -7325,6 +8137,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-813",
+    logo: "📊",
   },
   {
     id: "tool-0814",
@@ -7334,6 +8147,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-814",
+    logo: "📢",
   },
   {
     id: "tool-0815",
@@ -7343,6 +8157,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-815",
+    logo: "📚",
   },
   {
     id: "tool-0816",
@@ -7352,6 +8167,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-816",
+    logo: "🎨",
   },
   {
     id: "tool-0817",
@@ -7361,6 +8177,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-817",
+    logo: "✍️",
   },
   {
     id: "tool-0818",
@@ -7370,6 +8187,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-818",
+    logo: "💻",
   },
   {
     id: "tool-0819",
@@ -7379,6 +8197,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-819",
+    logo: "🎬",
   },
   {
     id: "tool-0820",
@@ -7388,6 +8207,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-820",
+    logo: "🎵",
   },
   {
     id: "tool-0821",
@@ -7397,6 +8217,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-821",
+    logo: "🔬",
   },
   {
     id: "tool-0822",
@@ -7406,6 +8227,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-822",
+    logo: "⚡",
   },
   {
     id: "tool-0823",
@@ -7415,6 +8237,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-823",
+    logo: "🎭",
   },
   {
     id: "tool-0824",
@@ -7424,6 +8247,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-824",
+    logo: "📊",
   },
   {
     id: "tool-0825",
@@ -7433,6 +8257,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-825",
+    logo: "📢",
   },
   {
     id: "tool-0826",
@@ -7442,6 +8267,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-826",
+    logo: "📚",
   },
   {
     id: "tool-0827",
@@ -7451,6 +8277,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-827",
+    logo: "🎨",
   },
   {
     id: "tool-0828",
@@ -7460,6 +8287,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-828",
+    logo: "✍️",
   },
   {
     id: "tool-0829",
@@ -7469,6 +8297,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-829",
+    logo: "💻",
   },
   {
     id: "tool-0830",
@@ -7478,6 +8307,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-830",
+    logo: "🎬",
   },
   {
     id: "tool-0831",
@@ -7487,6 +8317,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-831",
+    logo: "🎵",
   },
   {
     id: "tool-0832",
@@ -7496,6 +8327,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-832",
+    logo: "🔬",
   },
   {
     id: "tool-0833",
@@ -7505,6 +8337,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-833",
+    logo: "⚡",
   },
   {
     id: "tool-0834",
@@ -7514,6 +8347,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-834",
+    logo: "🎭",
   },
   {
     id: "tool-0835",
@@ -7523,6 +8357,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-835",
+    logo: "📊",
   },
   {
     id: "tool-0836",
@@ -7532,6 +8367,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-836",
+    logo: "📢",
   },
   {
     id: "tool-0837",
@@ -7541,6 +8377,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-837",
+    logo: "📚",
   },
   {
     id: "tool-0838",
@@ -7550,6 +8387,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-838",
+    logo: "🎨",
   },
   {
     id: "tool-0839",
@@ -7559,6 +8397,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-839",
+    logo: "✍️",
   },
   {
     id: "tool-0840",
@@ -7568,6 +8407,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-840",
+    logo: "💻",
   },
   {
     id: "tool-0841",
@@ -7577,6 +8417,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-841",
+    logo: "🎬",
   },
   {
     id: "tool-0842",
@@ -7586,6 +8427,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-842",
+    logo: "🎵",
   },
   {
     id: "tool-0843",
@@ -7595,6 +8437,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-843",
+    logo: "🔬",
   },
   {
     id: "tool-0844",
@@ -7604,6 +8447,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-844",
+    logo: "⚡",
   },
   {
     id: "tool-0845",
@@ -7613,6 +8457,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-845",
+    logo: "🎭",
   },
   {
     id: "tool-0846",
@@ -7622,6 +8467,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-846",
+    logo: "📊",
   },
   {
     id: "tool-0847",
@@ -7631,6 +8477,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-847",
+    logo: "📢",
   },
   {
     id: "tool-0848",
@@ -7640,6 +8487,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-848",
+    logo: "📚",
   },
   {
     id: "tool-0849",
@@ -7649,6 +8497,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-849",
+    logo: "🎨",
   },
   {
     id: "tool-0850",
@@ -7658,6 +8507,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-850",
+    logo: "✍️",
   },
   {
     id: "tool-0851",
@@ -7667,6 +8517,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-851",
+    logo: "💻",
   },
   {
     id: "tool-0852",
@@ -7676,6 +8527,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-852",
+    logo: "🎬",
   },
   {
     id: "tool-0853",
@@ -7685,6 +8537,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-853",
+    logo: "🎵",
   },
   {
     id: "tool-0854",
@@ -7694,6 +8547,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-854",
+    logo: "🔬",
   },
   {
     id: "tool-0855",
@@ -7703,6 +8557,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-855",
+    logo: "⚡",
   },
   {
     id: "tool-0856",
@@ -7712,6 +8567,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-856",
+    logo: "🎭",
   },
   {
     id: "tool-0857",
@@ -7721,6 +8577,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-857",
+    logo: "📊",
   },
   {
     id: "tool-0858",
@@ -7730,6 +8587,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-858",
+    logo: "📢",
   },
   {
     id: "tool-0859",
@@ -7739,6 +8597,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-859",
+    logo: "📚",
   },
   {
     id: "tool-0860",
@@ -7748,6 +8607,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-860",
+    logo: "🎨",
   },
   {
     id: "tool-0861",
@@ -7757,6 +8617,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-861",
+    logo: "✍️",
   },
   {
     id: "tool-0862",
@@ -7766,6 +8627,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-862",
+    logo: "💻",
   },
   {
     id: "tool-0863",
@@ -7775,6 +8637,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-863",
+    logo: "🎬",
   },
   {
     id: "tool-0864",
@@ -7784,6 +8647,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-864",
+    logo: "🎵",
   },
   {
     id: "tool-0865",
@@ -7793,6 +8657,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-865",
+    logo: "🔬",
   },
   {
     id: "tool-0866",
@@ -7802,6 +8667,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-866",
+    logo: "⚡",
   },
   {
     id: "tool-0867",
@@ -7811,6 +8677,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-867",
+    logo: "🎭",
   },
   {
     id: "tool-0868",
@@ -7820,6 +8687,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-868",
+    logo: "📊",
   },
   {
     id: "tool-0869",
@@ -7829,6 +8697,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-869",
+    logo: "📢",
   },
   {
     id: "tool-0870",
@@ -7838,6 +8707,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-870",
+    logo: "📚",
   },
   {
     id: "tool-0871",
@@ -7847,6 +8717,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-871",
+    logo: "🎨",
   },
   {
     id: "tool-0872",
@@ -7856,6 +8727,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-872",
+    logo: "✍️",
   },
   {
     id: "tool-0873",
@@ -7865,6 +8737,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-873",
+    logo: "💻",
   },
   {
     id: "tool-0874",
@@ -7874,6 +8747,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-874",
+    logo: "🎬",
   },
   {
     id: "tool-0875",
@@ -7883,6 +8757,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-875",
+    logo: "🎵",
   },
   {
     id: "tool-0876",
@@ -7892,6 +8767,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-876",
+    logo: "🔬",
   },
   {
     id: "tool-0877",
@@ -7901,6 +8777,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-877",
+    logo: "⚡",
   },
   {
     id: "tool-0878",
@@ -7910,6 +8787,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-878",
+    logo: "🎭",
   },
   {
     id: "tool-0879",
@@ -7919,6 +8797,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-879",
+    logo: "📊",
   },
   {
     id: "tool-0880",
@@ -7928,6 +8807,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-880",
+    logo: "📢",
   },
   {
     id: "tool-0881",
@@ -7937,6 +8817,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-881",
+    logo: "📚",
   },
   {
     id: "tool-0882",
@@ -7946,6 +8827,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-882",
+    logo: "🎨",
   },
   {
     id: "tool-0883",
@@ -7955,6 +8837,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-883",
+    logo: "✍️",
   },
   {
     id: "tool-0884",
@@ -7964,6 +8847,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-884",
+    logo: "💻",
   },
   {
     id: "tool-0885",
@@ -7973,6 +8857,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-885",
+    logo: "🎬",
   },
   {
     id: "tool-0886",
@@ -7982,6 +8867,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-886",
+    logo: "🎵",
   },
   {
     id: "tool-0887",
@@ -7991,6 +8877,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-887",
+    logo: "🔬",
   },
   {
     id: "tool-0888",
@@ -8000,6 +8887,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-888",
+    logo: "⚡",
   },
   {
     id: "tool-0889",
@@ -8009,6 +8897,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-889",
+    logo: "🎭",
   },
   {
     id: "tool-0890",
@@ -8018,6 +8907,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-890",
+    logo: "📊",
   },
   {
     id: "tool-0891",
@@ -8027,6 +8917,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-891",
+    logo: "📢",
   },
   {
     id: "tool-0892",
@@ -8036,6 +8927,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-892",
+    logo: "📚",
   },
   {
     id: "tool-0893",
@@ -8045,6 +8937,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-893",
+    logo: "🎨",
   },
   {
     id: "tool-0894",
@@ -8054,6 +8947,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-894",
+    logo: "✍️",
   },
   {
     id: "tool-0895",
@@ -8063,6 +8957,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-895",
+    logo: "💻",
   },
   {
     id: "tool-0896",
@@ -8072,6 +8967,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-896",
+    logo: "🎬",
   },
   {
     id: "tool-0897",
@@ -8081,6 +8977,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-897",
+    logo: "🎵",
   },
   {
     id: "tool-0898",
@@ -8090,6 +8987,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-898",
+    logo: "🔬",
   },
   {
     id: "tool-0899",
@@ -8099,6 +8997,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-899",
+    logo: "⚡",
   },
   {
     id: "tool-0900",
@@ -8108,6 +9007,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-900",
+    logo: "🎭",
   },
   {
     id: "tool-0901",
@@ -8117,6 +9017,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-901",
+    logo: "📊",
   },
   {
     id: "tool-0902",
@@ -8126,6 +9027,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-902",
+    logo: "📢",
   },
   {
     id: "tool-0903",
@@ -8135,6 +9037,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-903",
+    logo: "📚",
   },
   {
     id: "tool-0904",
@@ -8144,6 +9047,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-904",
+    logo: "🎨",
   },
   {
     id: "tool-0905",
@@ -8153,6 +9057,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-905",
+    logo: "✍️",
   },
   {
     id: "tool-0906",
@@ -8162,6 +9067,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-906",
+    logo: "💻",
   },
   {
     id: "tool-0907",
@@ -8171,6 +9077,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-907",
+    logo: "🎬",
   },
   {
     id: "tool-0908",
@@ -8180,6 +9087,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-908",
+    logo: "🎵",
   },
   {
     id: "tool-0909",
@@ -8189,6 +9097,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-909",
+    logo: "🔬",
   },
   {
     id: "tool-0910",
@@ -8198,6 +9107,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-910",
+    logo: "⚡",
   },
   {
     id: "tool-0911",
@@ -8207,6 +9117,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-911",
+    logo: "🎭",
   },
   {
     id: "tool-0912",
@@ -8216,6 +9127,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-912",
+    logo: "📊",
   },
   {
     id: "tool-0913",
@@ -8225,6 +9137,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-913",
+    logo: "📢",
   },
   {
     id: "tool-0914",
@@ -8234,6 +9147,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-914",
+    logo: "📚",
   },
   {
     id: "tool-0915",
@@ -8243,6 +9157,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-915",
+    logo: "🎨",
   },
   {
     id: "tool-0916",
@@ -8252,6 +9167,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-916",
+    logo: "✍️",
   },
   {
     id: "tool-0917",
@@ -8261,6 +9177,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-917",
+    logo: "💻",
   },
   {
     id: "tool-0918",
@@ -8270,6 +9187,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-918",
+    logo: "🎬",
   },
   {
     id: "tool-0919",
@@ -8279,6 +9197,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-919",
+    logo: "🎵",
   },
   {
     id: "tool-0920",
@@ -8288,6 +9207,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-920",
+    logo: "🔬",
   },
   {
     id: "tool-0921",
@@ -8297,6 +9217,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-921",
+    logo: "⚡",
   },
   {
     id: "tool-0922",
@@ -8306,6 +9227,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-922",
+    logo: "🎭",
   },
   {
     id: "tool-0923",
@@ -8315,6 +9237,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-923",
+    logo: "📊",
   },
   {
     id: "tool-0924",
@@ -8324,6 +9247,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-924",
+    logo: "📢",
   },
   {
     id: "tool-0925",
@@ -8333,6 +9257,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-925",
+    logo: "📚",
   },
   {
     id: "tool-0926",
@@ -8342,6 +9267,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-926",
+    logo: "🎨",
   },
   {
     id: "tool-0927",
@@ -8351,6 +9277,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-927",
+    logo: "✍️",
   },
   {
     id: "tool-0928",
@@ -8360,6 +9287,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-928",
+    logo: "💻",
   },
   {
     id: "tool-0929",
@@ -8369,6 +9297,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-929",
+    logo: "🎬",
   },
   {
     id: "tool-0930",
@@ -8378,6 +9307,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-930",
+    logo: "🎵",
   },
   {
     id: "tool-0931",
@@ -8387,6 +9317,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-931",
+    logo: "🔬",
   },
   {
     id: "tool-0932",
@@ -8396,6 +9327,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-932",
+    logo: "⚡",
   },
   {
     id: "tool-0933",
@@ -8405,6 +9337,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-933",
+    logo: "🎭",
   },
   {
     id: "tool-0934",
@@ -8414,6 +9347,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-934",
+    logo: "📊",
   },
   {
     id: "tool-0935",
@@ -8423,6 +9357,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-935",
+    logo: "📢",
   },
   {
     id: "tool-0936",
@@ -8432,6 +9367,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-936",
+    logo: "📚",
   },
   {
     id: "tool-0937",
@@ -8441,6 +9377,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-937",
+    logo: "🎨",
   },
   {
     id: "tool-0938",
@@ -8450,6 +9387,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-938",
+    logo: "✍️",
   },
   {
     id: "tool-0939",
@@ -8459,6 +9397,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-939",
+    logo: "💻",
   },
   {
     id: "tool-0940",
@@ -8468,6 +9407,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-940",
+    logo: "🎬",
   },
   {
     id: "tool-0941",
@@ -8477,6 +9417,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-941",
+    logo: "🎵",
   },
   {
     id: "tool-0942",
@@ -8486,6 +9427,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-942",
+    logo: "🔬",
   },
   {
     id: "tool-0943",
@@ -8495,6 +9437,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-943",
+    logo: "⚡",
   },
   {
     id: "tool-0944",
@@ -8504,6 +9447,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-944",
+    logo: "🎭",
   },
   {
     id: "tool-0945",
@@ -8513,6 +9457,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-945",
+    logo: "📊",
   },
   {
     id: "tool-0946",
@@ -8522,6 +9467,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-946",
+    logo: "📢",
   },
   {
     id: "tool-0947",
@@ -8531,6 +9477,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-947",
+    logo: "📚",
   },
   {
     id: "tool-0948",
@@ -8540,6 +9487,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-948",
+    logo: "🎨",
   },
   {
     id: "tool-0949",
@@ -8549,6 +9497,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-949",
+    logo: "✍️",
   },
   {
     id: "tool-0950",
@@ -8558,6 +9507,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-950",
+    logo: "💻",
   },
   {
     id: "tool-0951",
@@ -8567,6 +9517,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-951",
+    logo: "🎬",
   },
   {
     id: "tool-0952",
@@ -8576,6 +9527,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-952",
+    logo: "🎵",
   },
   {
     id: "tool-0953",
@@ -8585,6 +9537,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-953",
+    logo: "🔬",
   },
   {
     id: "tool-0954",
@@ -8594,6 +9547,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-954",
+    logo: "⚡",
   },
   {
     id: "tool-0955",
@@ -8603,6 +9557,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-955",
+    logo: "🎭",
   },
   {
     id: "tool-0956",
@@ -8612,6 +9567,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-956",
+    logo: "📊",
   },
   {
     id: "tool-0957",
@@ -8621,6 +9577,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-957",
+    logo: "📢",
   },
   {
     id: "tool-0958",
@@ -8630,6 +9587,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-958",
+    logo: "📚",
   },
   {
     id: "tool-0959",
@@ -8639,6 +9597,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-959",
+    logo: "🎨",
   },
   {
     id: "tool-0960",
@@ -8648,6 +9607,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-960",
+    logo: "✍️",
   },
   {
     id: "tool-0961",
@@ -8657,6 +9617,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-961",
+    logo: "💻",
   },
   {
     id: "tool-0962",
@@ -8666,6 +9627,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-962",
+    logo: "🎬",
   },
   {
     id: "tool-0963",
@@ -8675,6 +9637,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-963",
+    logo: "🎵",
   },
   {
     id: "tool-0964",
@@ -8684,6 +9647,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-964",
+    logo: "🔬",
   },
   {
     id: "tool-0965",
@@ -8693,6 +9657,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-965",
+    logo: "⚡",
   },
   {
     id: "tool-0966",
@@ -8702,6 +9667,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-966",
+    logo: "🎭",
   },
   {
     id: "tool-0967",
@@ -8711,6 +9677,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-967",
+    logo: "📊",
   },
   {
     id: "tool-0968",
@@ -8720,6 +9687,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-968",
+    logo: "📢",
   },
   {
     id: "tool-0969",
@@ -8729,6 +9697,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-969",
+    logo: "📚",
   },
   {
     id: "tool-0970",
@@ -8738,6 +9707,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-970",
+    logo: "🎨",
   },
   {
     id: "tool-0971",
@@ -8747,6 +9717,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-971",
+    logo: "✍️",
   },
   {
     id: "tool-0972",
@@ -8756,6 +9727,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-972",
+    logo: "💻",
   },
   {
     id: "tool-0973",
@@ -8765,6 +9737,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-973",
+    logo: "🎬",
   },
   {
     id: "tool-0974",
@@ -8774,6 +9747,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-974",
+    logo: "🎵",
   },
   {
     id: "tool-0975",
@@ -8783,6 +9757,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-975",
+    logo: "🔬",
   },
   {
     id: "tool-0976",
@@ -8792,6 +9767,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-976",
+    logo: "⚡",
   },
   {
     id: "tool-0977",
@@ -8801,6 +9777,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-977",
+    logo: "🎭",
   },
   {
     id: "tool-0978",
@@ -8810,6 +9787,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-978",
+    logo: "📊",
   },
   {
     id: "tool-0979",
@@ -8819,6 +9797,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-979",
+    logo: "📢",
   },
   {
     id: "tool-0980",
@@ -8828,6 +9807,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-980",
+    logo: "📚",
   },
   {
     id: "tool-0981",
@@ -8837,6 +9817,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-981",
+    logo: "🎨",
   },
   {
     id: "tool-0982",
@@ -8846,6 +9827,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-982",
+    logo: "✍️",
   },
   {
     id: "tool-0983",
@@ -8855,6 +9837,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-983",
+    logo: "💻",
   },
   {
     id: "tool-0984",
@@ -8864,6 +9847,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-984",
+    logo: "🎬",
   },
   {
     id: "tool-0985",
@@ -8873,6 +9857,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-985",
+    logo: "🎵",
   },
   {
     id: "tool-0986",
@@ -8882,6 +9867,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-986",
+    logo: "🔬",
   },
   {
     id: "tool-0987",
@@ -8891,6 +9877,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-987",
+    logo: "⚡",
   },
   {
     id: "tool-0988",
@@ -8900,6 +9887,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-988",
+    logo: "🎭",
   },
   {
     id: "tool-0989",
@@ -8909,6 +9897,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-989",
+    logo: "📊",
   },
   {
     id: "tool-0990",
@@ -8918,6 +9907,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-990",
+    logo: "📢",
   },
   {
     id: "tool-0991",
@@ -8927,6 +9917,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "claude",
     url: "https://example.com/tool-991",
+    logo: "📚",
   },
   {
     id: "tool-0992",
@@ -8936,6 +9927,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-992",
+    logo: "🎨",
   },
   {
     id: "tool-0993",
@@ -8945,6 +9937,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "gpt",
     url: "https://example.com/tool-993",
+    logo: "✍️",
   },
   {
     id: "tool-0994",
@@ -8954,6 +9947,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "google",
     url: "https://example.com/tool-994",
+    logo: "💻",
   },
   {
     id: "tool-0995",
@@ -8963,6 +9957,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-995",
+    logo: "🎬",
   },
   {
     id: "tool-0996",
@@ -8972,6 +9967,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "core",
     url: "https://example.com/tool-996",
+    logo: "🎵",
   },
   {
     id: "tool-0997",
@@ -8981,6 +9977,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "gpt",
     url: "https://example.com/tool-997",
+    logo: "🔬",
   },
   {
     id: "tool-0998",
@@ -8990,6 +9987,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "google",
     url: "https://example.com/tool-998",
+    logo: "⚡",
   },
   {
     id: "tool-0999",
@@ -8999,6 +9997,7 @@ export const tools: Tool[] = [
     isPremium: false,
     type: "claude",
     url: "https://example.com/tool-999",
+    logo: "🎭",
   },
   {
     id: "tool-1000",
@@ -9008,6 +10007,7 @@ export const tools: Tool[] = [
     isPremium: true,
     type: "core",
     url: "https://example.com/tool-1000",
+    logo: "📊",
   },
 ];
 

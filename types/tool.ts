@@ -10,6 +10,7 @@ export interface Tool {
   type: 'core' | 'google' | 'gpt' | 'claude';
   url: string;
   icon?: string;
+  logo?: string; // URL to tool's logo image or emoji fallback
 }
 
 export type ToolCategory = 
